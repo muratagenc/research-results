@@ -1,0 +1,96 @@
+{
+ "sota": {
+  "best": {
+   "value": 34.9,
+   "unit": "% PCE (AM1.5G, certified; area not stated in source)",
+   "approach": "Monolithic two-terminal perovskite/silicon tandem solar cell (value reported second-hand in reviews; device area and certifier not given in the pack)",
+   "sources": [
+    "S12",
+    "S15"
+   ],
+   "quote": "reaching a certified power conversion efficiency of 34.9% by 2025"
+  },
+  "claims": [
+   {
+    "text": "Perovskite/Si double-junction record reported as 34.85% (not stated as certified in abstract)",
+    "sources": [
+     "S15"
+    ]
+   },
+   {
+    "text": "Certified perovskite/Si tandem PCE approaching approximately 35%",
+    "sources": [
+     "S3"
+    ]
+   },
+   {
+    "text": "Monolithic perovskite/SHJ tandem 32.19% at 1 cm2 active area (certified 31.54%) using bidentate SAM 2PhPA-CzH",
+    "sources": [
+     "S8"
+    ]
+   },
+   {
+    "text": "1.04 cm2 monolithic perovskite/double-textured SHJ tandem 31.5% via piperazinium chloride dual-interface passivation",
+    "sources": [
+     "S11"
+    ]
+   },
+   {
+    "text": "Large-area (1.0208 cm2 top-cell class) perovskite/TOPCon monolithic tandem 31.32%, Voc 1.931 V, FF 81.54%",
+    "sources": [
+     "S9"
+    ]
+   },
+   {
+    "text": "Two-terminal perovskite/Si tandem >31% with certified Voc 2 V at 1 cm2; certified 28.9% at 60 cm2",
+    "sources": [
+     "S13"
+    ]
+   },
+   {
+    "text": "Four-terminal mechanically stacked perovskite/Si tandem 30.97%; 1.67 eV inverted WBG single cell certified 23.42%, FF 86.8%",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "text": "Flexible perovskite/c-Si monolithic tandem certified 29.88% (1.04 cm2 aperture)",
+    "sources": [
+     "S10"
+    ]
+   },
+   {
+    "text": "Perovskite/perovskite/Si triple junction 27.06% (1 cm2, third-party verified, reverse scan); certified 23.3% steady-state at 16 cm2",
+    "sources": [
+     "S14"
+    ]
+   },
+   {
+    "text": "All-inorganic perovskite 4-T tandem certified 21.54%",
+    "sources": [
+     "S4"
+    ]
+   },
+   {
+    "text": "Single-junction references: perovskite 27.0%, silicon 27.6%, organic 19.2%; c-Si theoretical limit 29.4%",
+    "sources": [
+     "S16",
+     "S15"
+    ]
+   },
+   {
+    "text": "Fill factor (series resistance, photoshunt, Si two-diode behaviour) is the main remaining gap to the tandem thermodynamic limit",
+    "sources": [
+     "S6"
+    ]
+   }
+  ]
+ },
+ "citations": {
+  "unknown_ids": [],
+  "uncited_claims": [],
+  "not_in_abstract": [],
+  "baseline_verified": true,
+  "problems": []
+ }
+}

@@ -1,0 +1,724 @@
+[
+ {
+  "sid": "S1",
+  "title": "High-Efficiency Perovskite/Silicon Tandem Solar Cells Based on Wide-Bandgap Perovskite Solar Cells with Unprecedented Fill Factor",
+  "year": 2026,
+  "venue": "Nano-Micro Letters",
+  "url": "https://doi.org/10.1007/s40820-025-01959-y",
+  "doi": "10.1007/s40820-025-01959-y",
+  "abstract": "Recent progress in inverted perovskite solar cells (iPSCs) highlights the critical role of interface engineering between the charge transport layer and perovskite. Self-assembled monolayers (SAM) on transparent conductive oxide electrodes serve effectively as hole transport layers, though challenges such as energy mismatches and surface inhomogeneities remain. Here, a blended self-assembled monolayer of (2-(9H-carbazol-9-yl)ethyl)phosphonic acid (2PACz) and (4-(3,6-Dimethyl-9H-carbazol-9-yl)butyl)phosphonic acid (Me-4PACz) is developed, offering improved surface potential uniformity and interfacial energy alignment compared to individual SAMs. Interactions between the SAMs and ionic species are investigated with simulation analysis conducted, revealing the elimination of interfacial energy barriers through precise energy-level tuning. This strategy enables wide-bandgap (1.67 eV) perovskite solar cells with inverted structures with over 24% efficiency, an open-circuit voltage (Voc) of 1.268 V, and a certified fill factor (FF) of 86.8%, leading to a certified efficiency of 23.42%. The approach also enables high-efficiency semi-transparent devices and a mechanically stacked four-terminal perovskite/silicon tandem solar cell reaching 30.97% efficiency.",
+  "authors": [
+   "Li\u2010Chun Chang",
+   "The Duong",
+   "Viqar Uddin Ahmad",
+   "Hualin Zhan",
+   "Anh Dinh Bui",
+   "Jana\u2010Isabelle Polzin"
+  ],
+  "cited_by": 22,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S2",
+  "title": "TOPCon-based bottom cells for perovskite/silicon tandem solar cells",
+  "year": 2026,
+  "venue": "Joule",
+  "url": "https://doi.org/10.1016/j.joule.2026.102396",
+  "doi": "10.1016/j.joule.2026.102396",
+  "abstract": "The drive toward higher solar cell efficiencies and a lower levelized cost of electricity is accelerating the research and development of perovskite/silicon tandem solar cells. Silicon heterojunction (SHJ) bottom cells have traditionally dominated perovskite/silicon tandem research due to their high open-circuit voltages ( V oc ) (>740 mV) and integration flexibility. However, recent advances in conventional tunnel oxide passivated contact (TOPCon) solar cells, including improvements in front-side passivation, doped poly-Si contact optimization, and laser-assisted firing technologies, have significantly narrowed the V oc gap, a trend that is increasingly reflected in the growing number of TOPCon-based tandem studies. In this work, we review the current status of TOPCon-based bottom cells for perovskite/silicon tandem integration, benchmarking them against SHJ-based tandems in terms of efficiency potential, manufacturability, cost, and scalability. Although certified efficiencies of TOPCon-based tandems still lag their SHJ counterparts, preliminary simulations predict that TOPCon-based tandems can achieve comparable power conversion efficiencies with SHJ-based tandems. A techno-economic analysis indicates that TOPCon's lower fabrication costs may offer critical advantages for mass and sustainable tandem production. Furthermore, we explore recent advances in process adaptations, including textured surface optimization, atomic hydrogenation, the development of transparent conductive oxide (TCO)-free interconnect layers, and bi-poly TOPCon structures, which collectively enhance the industrial feasibility of TOPCon-based tandem architectures. Finally, we identify key challenges, such as parasitic absorption, surface passivation losses on textured surfaces, sputter-induced damage, and dehydrogenation of TOPCon bottom cells.",
+  "authors": [
+   "Rabin Basnet",
+   "Zhongshu Yang",
+   "Viqar Uddin Ahmad",
+   "Nathan L. Chang",
+   "Kean Chern Fong",
+   "Di Yan"
+  ],
+  "cited_by": 13,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S3",
+  "title": "Key Challenges for Commercializing Perovskite\u2013Silicon Tandem Solar Cells",
+  "year": 2026,
+  "venue": "Carbon Energy",
+  "url": "https://doi.org/10.1002/cey2.70241",
+  "doi": "10.1002/cey2.70241",
+  "abstract": "Perovskite\u2013silicon tandem solar cells (PSTSCs) represent a transformative photovoltaic technology, with certified power conversion efficiencies (PCEs) approaching approximately 35%, surpassing the limits of single\u2010junction devices while retaining potential for cost\u2010effective, scalable deployment. Yet, the path from lab\u2010scale records to commercial viability is hindered by persistent challenges in long\u2010term stability, large\u2010area fabrication, and real\u2010world reliability. Here, we address key degradation mechanisms, ranging from intrinsic issues like halide segregation and interfacial delamination to extrinsic stressors such as dust, dew, hail, partial shading, and biogenic contamination, as well as system\u2010level concerns including hotspot formation, electrode corrosion, potential\u2010induced degradation (PID), and stress\u2010induced current mismatching. We further evaluate installation\u2010dependent performance factors (tilt angle, mounting height, albedo, wind, and thermal cycling) and review advances in film uniformity, interface engineering, and light management. Economic considerations, including levelized cost of electricity (LCOE) benchmarks, are assessed alongside the urgent need for standardized IEC/ISOS testing and independent validation. By integrating efficiency, stability, and cost into a unified framework, we propose a roadmap toward the 25\u2010year operational lifetime required for widespread PSTSC adoption, positioning them as a cornerstone of a sustainable, low\u2010carbon energy future.",
+  "authors": [
+   "Bilal Mehmood",
+   "Yuanyuan Qin",
+   "Abdul Sattar",
+   "Rabeea Eman",
+   "Faheem Abbas",
+   "S S Wu"
+  ],
+  "cited_by": 11,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S4",
+  "title": "Self-assembled 1D/3D heterojunction enables all-inorganic perovskite 4-terminal tandem solar cells with 21.54% certified efficiency",
+  "year": 2026,
+  "venue": "Nature Communications",
+  "url": "https://doi.org/10.1038/s41467-026-72099-z",
+  "doi": "10.1038/s41467-026-72099-z",
+  "abstract": "All-inorganic perovskite solar cells (PSCs) have emerged as a prominent research focus because the high thermal/photo stability they can offer is critical to commercialization of the burgeoning photovoltaic (PV) technology. However, there remain issues pertaining to the susceptibility of the all-inorganic perovskites to surface degradation from moisture ingress under ambient conditions and the suboptimal PV efficiency that still lags substantially behind that of their organic-inorganic hybrid counterparts. To address these challenges, this work employs an in situ self-assembly strategy to construct a 1D/3D perovskite heterojunction on top of the all-inorganic perovskite using tetrabutylammonium trifluoromethanesulfonate (TTFS). While typical ammonium salts only provide a cationic barrier or weak passivation, the TTFS-based design uniquely synergizes a hydrophobic cationic barrier with strong anionic passivation, and concurrently creates fast electron extraction channels through a nanostructured interface. This approach overcomes the conventional trade-off between stability and efficiency. By exploiting it to optimize a semi-transparent wide-band PSC for 4-terminal (4-T) tandem devices, a certified power conversion efficiency (PCE) of 17.10% was achieved together with exceptional operational stability under maximum power point (MPP) tracking-maintaining 80% of the initial PCE (T80) after operating for 1210 hours at 65 \u00b0C and 650 hours at 85 \u00b0C (ISOS-L-2). When it is combined with a narrow-band all-inorganic PSC in the 4-T tandem configuration, a certified efficiency of 21.54% was obtained, which is the highest reported for this type of tandem cells. Through synergistic optimization of interface stabilization and tandem optoelectronic management, this work provides valuable insights for developing efficient and stable all-inorganic perovskite tandem solar cells.",
+  "authors": [
+   "Haitao Zhang",
+   "Mingyu Hu",
+   "Qingqing Zhang",
+   "Yen\u2010Hung Lin",
+   "Qiang Lou",
+   "Maojun Sun"
+  ],
+  "cited_by": 6,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S5",
+  "title": "Application of Stable and Efficient Wide bandgap Perovskite on Perovskite/Si Tandem Solar Cells",
+  "year": 2026,
+  "venue": "ANU Open Research (Australian National University)",
+  "url": "https://doi.org/10.25911/aa10-ek86",
+  "doi": "10.25911/aa10-ek86",
+  "abstract": "Metal halide perovskites (MHPs) have advanced rapidly as photovoltaic absorbers owing to their strong optical absorption, long minority-carrier diffusion lengths, bandgap tunability, and compatibility with solution processing. Wide-bandgap (WBG, \u22481.63-1.8 eV) compositions are particularly attractive as top cells in perovskite/Si tandems yet inverted (p-i-n) WBG devices remain limited by interfacial non-radiative recombination, extraction barriers arising from imperfect interface energy alignment, and halide-segregation induced instability. Chapter 1 surveys perovskite photovoltaics with an emphasis on WBG devices: fundamental MHP properties (crystal/phase stability, defect tolerance, optical constants, carrier transport), device architectures (single-junction and perovskite/Si tandems), and the specific requirements and pain points of WBG top cells: open-circuit voltage (Voc) deficit, fill-factor (FF) loss from contact resistance and interfacial energy barrier, and light-driven phase segregation. Chapter 2 develops a buried-interface passivation strategy for inverted WBG perovskite solar cells (PSCs). Interlayers (e.g., ammonium halides and conjugated polyelectrolytes) are inserted between the hole transport layer (HTL) and perovskite to promote the perovskite growth, passivate interfacial defects, and mitigate ionic migration. The study combines steady-state photoluminescence (PL), water contact angle measurement, scanning electron microscopy (SEM), transmission electron microscopy (TEM), grazing incidence X-ray diffraction (GIXRD), space charge limited current (SCLC) measurement to evidence the formation of the two-dimensional (2D) perovskite, reduced non-radiative recombination and improved contact quality. Device metrics [JV, stabilized power output, external quantum efficiency (EQE)] and light-stress testing confirm gains in power conversion efficiency (PCE) alongside enhanced operational stability. Chapter 3 advances a complementary energy-level alignment strategy at the perovskite/HTL interface. Self-assembled monolayers (SAMs) with tunable dipoles, exemplified by blending phosphonic-acid carbazole derivatives, are used to deepen the HTL work function (WF) and mitigate the hole-injection barrier introduced by WBG perovskites\u2019 deeper valence bands. Work-function/valence-band alignment is quantified by Kelvin probe force microscopy (KPFM) mapping with improved homogeneous potential distribution. Which aligned with the reduced of the surface roughness as suggested by the atomic-force microscopy (AFM). Which allows void-less perovskite surface observed in the SEM. The interactions between cations and anions with SAMs functionalized with additional methyl groups on the benzene ring were probed using Fourier transform infrared spectroscopy (FTIR), steady-state electroluminescence (EL), PL, and X-ray photoelectron spectroscopy (XPS). The blended SAMs have been incorporated into the device with the quasi-Fermi level splitting (QFLS) suggested negligible loss of carrier transport at the interface. The device modelling COMSOL Multiphysics software results indicate that improper energy alignment at the HTL/perovskite interface creates an unfavourable energy barrier, which hinders efficient charge transfer. A mechanically stacked, four-terminal (4T) perovskite/Si tandem configuration was accomplished using an industrially prevalent Si bottom cell structure, the tunnel oxide passivated contact (TOPCon) Si cell. Device metrics (JV, stabilized power output, EQE) and light-stress testing confirm gains in PCE alongside enhanced operational stability. Chapter 4 synthesizes the findings and outlines future work: co-optimizing buried passivation and dipole engineering; improving ultraviolet (UV)/thermal robustness of HTLs and passivants; and tandem-oriented optical engineering [e.g., refractive-index-matched interlayers and thinner sputtered transparent conductive oxide (TCO)] to minimize parasitic while preserving stability. Collectively, the thesis identifies buried-interface loss as the dominant bottleneck in WBG inverted PSCs and delivers two experimentally validated, complementary routes: defect passivation and energy-level alignment, that reduce interfacial recombination, strengthen carrier selectivity, and improve stability. The resulting design rules are readily transferrable to scalable fabrication and accelerate the deployment of high-performance, stable WBG top cells for monolithic perovskite/Si tandems.",
+  "authors": [
+   "Li\u2010Chun Chang"
+  ],
+  "cited_by": 0,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S6",
+  "title": "Characterizing Fill Factor Limitations in Perovskite-Silicon Tandem Solar Cells",
+  "year": 2026,
+  "venue": "arXiv",
+  "url": "http://arxiv.org/abs/2604.24098v1",
+  "doi": "",
+  "abstract": "Perovskite-silicon tandem technology has exceeded the single junction theoretical efficiency limit. However, there is still distance to the thermodynamic limit mainly caused by the fill factor. This work presents a methodology to illustrate the mechanisms of FF loss in perovskite-Si monolithic tandem solar cells. Apart from the series resistance related loss characterized by electroluminescence, another loss factor is from the photoshunt, a phenomenon in which the parallel resistance apparently reduces under illumination in perovskite solar cells due to the moderate charge transport layer mobility. In addoition, the two-diode property of the Si cell can also influence the FF of tandem devices. The photoshunt can be hidden when the bottom cell is over illuminated, which explains highly efficient tandem solar cells are usually bottom cell limited. This work outlines strategies that overcoming the photoshunt issue can move the perovskite top cell closer to low FF losses in tandem solar cells.",
+  "authors": [
+   "Yueming Wang",
+   "Nan Sun",
+   "Chris Dreessen",
+   "Gaosheng Huang",
+   "Alexander Eberst",
+   "Kaining Ding"
+  ],
+  "cited_by": 0,
+  "origin": "arxiv"
+ },
+ {
+  "sid": "S7",
+  "title": "Recent Advances in Wide\u2010Bandgap Perovskite Solar Cells",
+  "year": 2025,
+  "venue": "Advanced Materials",
+  "url": "https://doi.org/10.1002/adma.202418622",
+  "doi": "10.1002/adma.202418622",
+  "abstract": "Wide-bandgap (WBG) perovskite solar cells (PSCs) have garnered considerable attention of late for their potential as semitransparent photovoltaics for building integration, top-cells in tandem configurations, and indoor photovoltaics (IPVs) for Internet of Things (IoT) applications. However, recent investigations have unveiled that underlying defect-mediated phase segregation, ion migration, lattice strain, and other factors can give rise to self-accelerated degradation reactions and the contraction of quasi-Fermi level splitting (QFLS) within devices. Extensive efforts have been undertaken to reduce defect densities in bulks, at surfaces, and across interfaces with charge transport layers (CTLs). This review provides a timely and comprehensive understanding of the intrinsic defect ecosystem in WBG perovskites, and mechanistically elucidates their impacts on device stability and open circuit voltage losses. Subsequently, recent advances in defect passivation strategies are cross-sectionally overviewed, covering various components of devices. The applications of WBG PSCs in semitransparent devices, tandem applications, and IPVs are discussed. Finally, prospects and challenges are proposed, providing insights for future research and technological advancements.",
+  "authors": [
+   "Jianjun Mei",
+   "Feng Yan"
+  ],
+  "cited_by": 146,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S8",
+  "title": "Achieving 32% Efficiency in Perovskite/Silicon Tandem Solar Cells with Bidentate\u2010Anchored Superwetting Self\u2010Assembled Molecular Layers",
+  "year": 2025,
+  "venue": "Angewandte Chemie International Edition",
+  "url": "https://doi.org/10.1002/anie.202502730",
+  "doi": "10.1002/anie.202502730",
+  "abstract": "The inhomogeneity of hole-selective self-assembled molecular layers (SAMLs) often arises from the insufficient bonding between anchors and metal oxide, particularly on textured silicon surfaces when fabricating monolithic perovskite/silicon tandem solar cells (P/S-TSCs) and the hydrophobic carbazole complicates the fabrication of high-quality perovskite films. To address this, we developed a novel bidentate-anchored superwetting aromatic SAM based on an upside-down carbazole core as a hole-selective layer (HSL), denoted as ((9H-carbazole-3,6-diyl)bis(4,1-phenylene))bis(phosphonic acid) (2PhPA-CzH). The bisphosphonate-anchored exhibited enhanced adsorption capabilities and efficient hole extraction/transport, and the reversely substituted carbazole ring contributed a friendly super wetting underlayer that enabled high-quality perovskite films with minimized energetic mismatches, which 2PhPA-CzH played a pivotal role in dual interfacial energy regulation. Through these advancements, the optimized wide-bandgap (1.68 eV) PSCs demonstrated an improved PCE of 22.83% and excellent stability with T90 exceeding 1000 h under damp-heat conditions (ISOS-D-3, 85% RH, 85 \u00b0C), representing one of the best performances for SAMs as HSL-based PSCs. Notably, 2PhPA-CzH-functionalized recombination layers extended to submicron-pyramid texture SHJ to fabricate P/S-TSCs, achieving an impressive efficiency of 32.19% at an active area of 1 cm2 (certified 31.54%) while maintaining excellent photostability. This work offers guidance for designing multidentate-anchored SAMs to realize record PCE and excellent stability in P/S-TSCs.",
+  "authors": [
+   "Chi Li",
+   "Yong Chen",
+   "Yuheng Li",
+   "Zhewei Zhang",
+   "Jing Fang Yang",
+   "Yao Wang"
+  ],
+  "cited_by": 96,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S9",
+  "title": "Highly Efficient Monolithic Perovskite/TOPCon Silicon Tandem Solar Cells Enabled by \u201cHalide Locking\u201d",
+  "year": 2025,
+  "venue": "Advanced Materials",
+  "url": "https://doi.org/10.1002/adma.202416150",
+  "doi": "10.1002/adma.202416150",
+  "abstract": "Perovskite/silicon tandem solar cells (TSCs) are promising candidates for commercialization due to their outstanding power conversion efficiencies (PCEs). However, controlling the crystallization process and alleviating the phases/composition inhomogeneity represent a considerable challenge for perovskite layers grown on rough silicon substrates, ultimately limiting the efficiency and stability of TSC. Here, this study reports a \"halide locking\" strategy that simultaneously modulates the nucleation and crystal growth process of wide bandgap perovskites by introducing a multifunctional ammonium salt, thioacetylacetamide hydrochloride (TAACl), to bind with all types of cations and anions in the mixed halide perovskite precursor. The approach not only enables excellent compositional uniformity in the wet-film stage but also induces preferred orientation along the (001) plane following nucleation, leading to enhanced homogeneity of the perovskite film in both vertical and horizontal directions over long-length scales. The resulting wide-bandgap perovskite solar cells yield exceptional open-circuit voltage-fill factor products (VOC \u00d7 FF) of 1.074 and 1.040 in small- (0.0414 cm2) and large-area (1.0208 cm2) devices, respectively. Corresponding large-area tandem solar cells based on the Tunnel Oxide Passivated Contact (TOPCon) silicon subcells achieve a record PCE of 31.32% with a remarkable VOC of 1.931 V and FF of 81.54%.",
+  "authors": [
+   "Lina Wang",
+   "Ning Wang",
+   "Xin Wu",
+   "Baoze Liu",
+   "Qi Liu",
+   "Bo Li"
+  ],
+  "cited_by": 82,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S10",
+  "title": "Flexible perovskite/silicon monolithic tandem solar cells approaching 30% efficiency",
+  "year": 2025,
+  "venue": "Nature Communications",
+  "url": "https://doi.org/10.1038/s41467-025-61081-w",
+  "doi": "10.1038/s41467-025-61081-w",
+  "abstract": "Thanks to their excellent properties of low cost, lightweight, portability, and conformity, flexible perovskite-based tandem solar cells show great potentials for energy harvesting applications, with flexible perovskite/c-silicon tandem solar cells particularly promising for achieving high efficiency. However, performance of flexible perovskite/c-silicon monolithic tandem solar cells still greatly lags, due to challenges in simultaneously achieving both efficient photocarrier transport and reliable mitigation of residual stress. Here, we reveal the critical role of perovskite phase homogeneity, for achieving highly-efficient and mechanical-stable flexible perovskite/c-silicon heterojunction monolithic tandem solar cells (PSTs) with textured surface. Through ensuring high phase homogeneity, which promotes charge transfer across all facets of the pyramid on the textured substrates and releases the residual stress at the perovskite/c-silicon interface, we demonstrate flexible PSTs with a bending curvature of 0.44 cm-1, and a certified power conversion efficiency of 29.88% (steady-state 29.2%, 1.04 cm2 aperture area), surpassing all other types of flexible perovskite-based photovoltaic devices. Our results can lead to broad applications and commercialization of flexible perovskite/c-silicon tandem photovoltaics.",
+  "authors": [
+   "Yinqing Sun",
+   "Faming Li",
+   "Hao Zhang",
+   "Wenzhu Liu",
+   "Zenghui Wang",
+   "Lin Mao"
+  ],
+  "cited_by": 74,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S11",
+  "title": "Top-Down Dual-Interface Carrier Management for Highly Efficient and Stable Perovskite/Silicon Tandem Solar Cells",
+  "year": 2025,
+  "venue": "Nano-Micro Letters",
+  "url": "https://doi.org/10.1007/s40820-024-01631-x",
+  "doi": "10.1007/s40820-024-01631-x",
+  "abstract": "Despite significant advancements in the power conversion efficiency (PCE) of perovskite/silicon tandem solar cells, improving carrier management in top cells remains challenging due to the defective dual interfaces of wide-bandgap perovskite, particularly on textured silicon surfaces. Herein, a series of halide ions (Cl-, Br-, I-) substituted piperazinium salts are designed and synthesized as post-treatment modifiers for perovskite surfaces. Notably, piperazinium chloride induces an asymmetric bidirectional ions distribution from the top to the bottom surface, with large piperazinium cations concentrating at the perovskite surface and small chloride anions migrating downward to accumulate at the buried interface. This results in effective dual-interface defect passivation and energy band modulation, enabling wide-bandgap (1.68 eV) perovskite solar cells to achieve a PCE of 22.3% and a record product of open-circuit voltage \u00d7 fill factor (84.4% relative to the Shockley-Queisser limit). Furthermore, the device retains 91.3% of its initial efficiency after 1200 h of maximum power point tracking without encapsulation. When integrated with double-textured silicon heterojunction solar cells, a remarkable PCE of 31.5% is achieved for a 1.04 cm2 monolithic perovskite/silicon tandem solar cell, exhibiting excellent long-term operational stability (T80 = 755 h) without encapsulation in ambient air. This work provides a convenient strategy on dual-interface engineering for making high-efficiency and stable perovskite platforms.",
+  "authors": [
+   "Xin Li",
+   "Zhiqin Ying",
+   "Shuo Li",
+   "Lei Chen",
+   "Meili Zhang",
+   "Linhui Liu"
+  ],
+  "cited_by": 69,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S12",
+  "title": "A Review on Perovskite/Silicon Tandem Solar Cells: Current Status and Future Challenges",
+  "year": 2025,
+  "venue": "Energies",
+  "url": "https://doi.org/10.3390/en18164327",
+  "doi": "10.3390/en18164327",
+  "abstract": "Perovskite/Si tandem solar cells (PSTSCs) have emerged as a leading candidate for surpassing the Shockley\u2013Queisser (SQ) efficiency limit inherent to single-junction silicon solar cells. Following their inaugural demonstration in 2015, perovskite/Si tandem solar cells have experienced remarkable technological progression, reaching a certified power conversion efficiency of 34.9% by 2025. To elucidate pathways for realizing the full potential of perovskite/Si tandem solar cells, this review commences with an examination of fundamental operational mechanisms in multi-junction photovoltaic architectures. Subsequent sections systematically analyze technological breakthroughs across three critical PSTSC components organized by an optical path sequence: (1) innovations in perovskite photoactive layers through component engineering, additive optimization, and interfacial modification strategies; (2) developments in charge transport and recombination management via advanced interconnecting layers; and (3) silicon subcell architectures. The review concludes with a critical analysis of persistent challenges in device stability, scalability, structural optimization and fabrication method, proposing strategic research directions to accelerate the transition from laboratory-scale achievements to commercially viable photovoltaic solutions.",
+  "authors": [
+   "Jingyu Huang",
+   "Lin Mao"
+  ],
+  "cited_by": 65,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S13",
+  "title": "60 cm2 perovskite-silicon tandem solar cells with an efficiency of 28.9% by homogeneous passivation",
+  "year": 2025,
+  "venue": "Nature Communications",
+  "url": "https://doi.org/10.1038/s41467-025-63673-y",
+  "doi": "10.1038/s41467-025-63673-y",
+  "abstract": "Inverted perovskite solar cells face performance limitations due to non-radiative recombination at the perovskite surfaces in devices, including functional layers. Advanced characterization and density functional theory reveal that phosphonic acids passivate perovskite surface defects, while piperazinium chloride mitigates interface recombination by improving energy level alignment, introducing a field effect, and homogenizing the surface. Together, the quasi-Fermi level splitting of the perovskite is homogeneously increased by ca. 100 mV. This enables two-terminal perovskite-on-silicon tandems to achieve a certified open-circuit voltage of 2 V for a 1 cm\u00b2 device and high performance in excess of 31%. The scalability of the passivation is furthermore demonstrated with homogeneously passivated devices reaching certified efficiencies of 28.9% for an active area of 60 cm\u00b2.",
+  "authors": [
+   "Kerem Artuk",
+   "Aleksandra Oranskaia",
+   "Deniz T\u00fcrkay",
+   "Felipe Saenz",
+   "Mounir Driss Mensi",
+   "Michele De Bastiani"
+  ],
+  "cited_by": 61,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S14",
+  "title": "Tailoring nanoscale interfaces for perovskite\u2013perovskite\u2013silicon triple-junction solar cells",
+  "year": 2025,
+  "venue": "Nature Nanotechnology",
+  "url": "https://doi.org/10.1038/s41565-025-02015-x",
+  "doi": "10.1038/s41565-025-02015-x",
+  "abstract": "Triple-junction solar cells theoretically outperform their double-junction and single-junction counterparts in power conversion efficiency, yet practical perovskite-perovskite-silicon devices have fallen short of both theoretical limits and commercial targets. To address surface defects in the top perovskite junction, we introduce a piperazine-1,4-diium chloride treatment, which replaces less stable lithium fluoride. For interfacing the top and middle perovskite junctions, we optimize the size of gold nanoparticles deposited on atomic layer-deposited tin oxide for best ohmic contacting with minimal optical losses. Applying these strategies, our champion 1-cm2 triple-junction cell achieved a third party-verified reverse-scan power conversion efficiency of 27.06% with an open circuit voltage of 3.16 V. Scaling up to 16 cm2, the device produced a certified steady-state power conversion efficiency of 23.3%. Device longevity also improved by eliminating methylammonium and incorporating rubidium into the perovskite bulk alongside the piperazine-1,4-diium chloride surface layer. An encapsulated 1-cm2 cell retained 95% of its initial efficiency after 407 h at maximum power point and passed the IEC 61215 thermal cycling test. These results represent advancements towards efficient and stable perovskite-perovskite-silicon triple-junction solar cells.",
+  "authors": [
+   "Jianghui Zheng",
+   "Guoliang Wang",
+   "Leiping Duan",
+   "Weiyuan Duan",
+   "Yang Jiang",
+   "Phoebe Pearce"
+  ],
+  "cited_by": 47,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S15",
+  "title": "Monolithic Perovskite/Perovskite/Silicon Triple-Junction Solar Cells: Fundamentals, Progress, and Prospects",
+  "year": 2025,
+  "venue": "Nano-Micro Letters",
+  "url": "https://doi.org/10.1007/s40820-025-01836-8",
+  "doi": "10.1007/s40820-025-01836-8",
+  "abstract": "Crystalline silicon (c-Si) solar cells, though dominating the photovoltaic market, are nearing their theoretical power conversion efficiencies (PCE) limit of 29.4%, necessitating the adoption of multi-junction technology to achieve higher performance. Among these, perovskite-on-silicon-based multi-junction solar cells have emerged as a promising alternative, where the perovskite offering tunable bandgaps, superior optoelectronic properties, and cost-effective manufacturing. Recent announced double-junction solar cells (PSDJSCs) have achieved the PCE of 34.85%, surpassing all other double-junction technologies. Encouragingly, the rapid advancements in PSDJSCs have spurred increased research interest in perovskite/perovskite/silicon triple-junction solar cells (PSTJSCs) in 2024. This triple-junction solar cell configuration demonstrates immense potential due to their optimum balance between achieving a high PCE limit and managing device complexity. This review provides a comprehensive analysis of PSTJSCs, covering fundamental principles, and technological milestones. Current challenges, including current mismatch, open-circuit voltage deficits, phase segregation, and stability issues, and their corresponding strategies are also discussed, alongside future directions to achieve long-term stability and high PCE. This work aims to advance the understanding of the development in PSTJSCs, paving the way for their practical implementation.",
+  "authors": [
+   "Leiping Duan",
+   "Xin Yu Cui",
+   "Cheng Xu",
+   "Zhong Xiang Chen",
+   "Jianghui Zheng"
+  ],
+  "cited_by": 40,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S16",
+  "title": "Perovskite\u2010Based Triple\u2010Junction Solar Cells",
+  "year": 2025,
+  "venue": "Small",
+  "url": "https://doi.org/10.1002/smll.202502526",
+  "doi": "10.1002/smll.202502526",
+  "abstract": "Traditional perovskite solar cells utilize a single bandgap-based perovskite layer for light-to-energy conversion. In contrast, triple-junction solar cells enhance light absorption and improve power conversion efficiency (PCE) by integrating three photoactive layers with distinct bandgaps. These layers absorb different light wavelengths, enabling a broader solar spectrum capture and significantly improving PCE. By optimizing interlayer architectures, triple-junction solar cells overcome the efficiency limitations of single-junction devices. Recent lab advancements have achieved over 30% efficiency in perovskite-based triple-junction solar cells, surpassing the 27.0% PCE of single-junction perovskite cells, 27.6% for silicon-based single-junction cells, and 19.2% for organic solar cells. Nonetheless, challenges persist in enhancing PCE, improving material and device stability, addressing manufacturing complexities, and managing end-of-life disposal. Additionally, constructing multilayer structures demands precise control over interfacial and layer thickness parameters. Here, the structural principles of multijunction solar cells are explored and an in-depth analysis of various perovskite-based triple-junction configurations, including all-Perovskite, Perovskite/Perovskite/Si, and Perovskite/Perovskite/Organic combinations is provided.",
+  "authors": [
+   "Mengyao Wang",
+   "Xinyu Li",
+   "Zijie He",
+   "Cong Chen"
+  ],
+  "cited_by": 15,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S17",
+  "title": "Optimizing energy yield of monolithic perovskite/silicon tandem solar cells in real-world Conditions: The impact of luminescent coupling",
+  "year": 2025,
+  "venue": "Solar Energy Materials and Solar Cells",
+  "url": "https://doi.org/10.1016/j.solmat.2025.113730",
+  "doi": "10.1016/j.solmat.2025.113730",
+  "abstract": "Efficient light management is key to maximizing power conversion efficiency (PCE) in monolithic perovskite/silicon tandem solar cells. Achieving peak efficiency requires closely matched current generation in all junctions, especially in integrated configurations. However, real-world conditions vary significantly due to factors such as sunlight spectrum, diffuse-to-direct sunlight ratio, angular distribution of light, subcell temperature coefficients, and ground reflection. This study introduces a comprehensive optical and device simulation to optimize perovskite/silicon tandem cells, considering experimental luminescent coupling (LC) efficiency and its dependence on working conditions, alongside variations in radiative recombination, effect of temperature on absorptivity spectra, and cloud cover. Our results show potential energy yield improvements of up to 1.4 % with LC, based on current perovskite radiative recombination records, and up to 4 % with direct bandgap materials. Although radiative recombination's dependence on excitation intensity reduces output power and requires thicker absorbers, LC compensates for these losses. LC also lowers the optimized bandgap for the perovskite top cell from 1.72 eV to 1.64\u20131.68 eV, or even lower in regions with redshifted irradiance. Additionally, optimization revealed that thinner silicon bottom cells require a higher perovskite top cell bandgap, impacting the balance between fabrication cost and cell stability.",
+  "authors": [
+   "Khoa Nguyen",
+   "Marco Ernst",
+   "Abhnil Amtesh Prasad",
+   "Thien N. Truong",
+   "Ziv Hameiri",
+   "Heping Shen"
+  ],
+  "cited_by": 14,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S18",
+  "title": "Enhancing Stability and Efficiency in Tandem Perovskite- Silicon Based Solar Cells",
+  "year": 2025,
+  "venue": "Journal of Advances in Science and Technology",
+  "url": "https://doi.org/10.29070/2vcha632",
+  "doi": "10.29070/2vcha632",
+  "abstract": "Tandem Solar Cells that combine perovskite and silicon absorbers are gaining attention for their ability to overcome the efficiency ceilings faced by single- junction technologies. This work systematically investigates methods for simultaneously improving the durability and energy conversion efficiency of perovskite silicon tandem cells through material engineering, interface optimization, and advanced encapsulation techniques. A detailed investigation of perovskite composition modifications, interface passivation layers, and barrier coatings is conducted to suppress degradation mechanisms caused by moisture, UV exposure, and thermal stress. The study also examines the impact of scalable fabrication processes, such as vapor deposition and low-temperature solution methods, on device reliability and uniformity. Experimental results demonstrate improved stability under accelerated aging conditions and a significant gain in overall efficiency due to optimized charge transport and reduced recombination losses. The findings contribute to advancing the commercial viability of tandem perovskite\u2013silicon solar technologies for next-generation renewable energy systems.",
+  "authors": [
+   "Huma Parveen Mansuri"
+  ],
+  "cited_by": 0,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S19",
+  "title": "Enhanced charge carrier management for perovskite/silicon tandem solar cells",
+  "year": 2025,
+  "venue": "International Conference on Hybrid and Organic Photovoltaics (HOPV)",
+  "url": "https://doi.org/10.29363/nanoge.hopv.2025.046",
+  "doi": "10.29363/nanoge.hopv.2025.046",
+  "abstract": "Monolithic perovskite/silicon (Si) tandem solar cells have recently emerged as a highly promising technology for next-generation photovoltaics, offering the potential to exceed the Shockley-Queisser efficiency limit of single-junction solar cells. Currently, the record efficiency for this technology stands at 34.6%, showcasing significant progress in the field. Despite this achievement, the theoretical efficiency limit for perovskite/Si tandem solar cells is estimated to be 45%, indicating ample opportunity for further optimization and performance enhancement. In this study, we report on a systematic optimization of the front stack of monolithic perovskite/TOPCon-Si tandem solar cells with a planar front-side configuration. These optimizations resulted in low reflection losses of approximately 6.3% across the 350\u20131100 nm spectral range and a cumulative short-circuit current density (JSC) of 40.3 mA/cm\u00b2 (sum of the top and bottom cells). The optimized device achieved a power conversion efficiency (PCE) of 29.5%. We systematically optimized the front-side design of monolithic perovskite/Si tandem solar cells to minimize reflection losses and enhance current generation. Key strategies included: (1) the implementation of advanced anti-reflection coatings (ARC) to reduce parasitic reflection losses, (2) the refinement of sputtered transparent conductive electrodes to improve front electrode performance, and (3) the optimization of the thickness and width of front-side contact fingers to balance shading and conductivity. These improvements collectively contributed to an increased current generation of 1\u20132 mA/cm\u00b2, demonstrating the potential for further performance enhancement in tandem solar cells.",
+  "authors": [
+   "Xuzheng Liu",
+   "Mohammad Gholipoor",
+   "Benjamin Hacene",
+   "Petermann Julian",
+   "Lingyi Fang",
+   "Renjun Guo"
+  ],
+  "cited_by": 0,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S20",
+  "title": "CsCl seed layer homogenizes co-evaporated perovskite growth for high-efficiency fully textured perovskite-silicon tandem solar cells",
+  "year": 2025,
+  "venue": "arXiv",
+  "url": "http://arxiv.org/abs/2511.23004v1",
+  "doi": "",
+  "abstract": "Monolithic perovskite-silicon tandem solar cells experienced a significant increase in efficiency, making them viable for industrial applications. Among the various scalable and industry-compatible metal halide perovskite deposition techniques, co-evaporation stands out as particularly well-suited for perovskite-silicon tandem solar cells due to its ability to conformally cover textured silicon bottom cells. Solution-processed [2-(3,6-Dimethoxy-9H-carbazol-9-yl)ethyl]phosphonic acid (MeO-2PACz) is commonly used as a hole-transporting material for co-evaporated metal halide perovskites. However, we show that it covers the textured surface of silicon bottom cells unevenly, impacting the film growth and leading to the formation of residual PbI2 at the buried interface. The present study reveals via X-ray photoemission electron microscopy (XPEEM) and infrared scattering-type scanning near-field optical microscope (IR s-SNOM) that a CsCl seed layer fosters organic precursor incorporation across the MeO-2PACz/perovskite interface, even in the areas with a thin MeO-2PACz layer, thereby preventing the formation of interfacial PbI2 and leading to larger apparent grains. The improvement of the metal halide perovskite film quality on the MeO-2PACz/perovskite interface and the bulk perovskite film led to 30.3% (29.7% certified) efficient perovskite-silicon tandem solar cell. The present work highlights the importance of a seed layer for a robust growth of co-evaporated metal halide perovskite and represents an important milestone for the transfer of perovskite-silicon tandem solar cells from laboratory to industry.",
+  "authors": [
+   "Viktor \u0160korjanc",
+   "Stefanie Severin",
+   "Alexander Veber",
+   "Mauricio J. Prieto",
+   "Liviu C. T\u0103nase",
+   "Aleksandra Miaskiewicz"
+  ],
+  "cited_by": 0,
+  "origin": "arxiv"
+ },
+ {
+  "sid": "S21",
+  "title": "Routes for Light Management in Monolithic Perovskite/Silicon Tandem Solar Cells",
+  "year": 2025,
+  "venue": "arXiv",
+  "url": "http://arxiv.org/abs/2511.02548v1",
+  "doi": "10.1109/JPHOT.2025.3591383",
+  "abstract": "Fully-textured perovskite/silicon tandem solar cells have emerged as promising candidates for next-generation photovoltaics. The optical functions of full texturing, however, are not yet fully understood. A key challenge is the requirement for perovskite layer texturing, which often leads to increased electrical losses. Here, we elucidate the distinct optical roles of front and rear textures in tandem configurations using optical simulations and use these insights to propose a new architecture that eliminates the need for perovskite surface texturing. We demonstrate that our proposed structure achieves optical results comparable to those of fully-textured devices, while its planar perovskite layer has the potential to reduce electrical losses. The high optical performance also results in higher efficiency if a texture-induced voltage loss as low as 50 mV is assumed, which is about six times lower than the loss of fully-textured devices, thus enabling higher efficiencies within a simplified design. Our results show that perovskite texturing is not essential for optimal light management, thus opening the way to combine efficient light management with high electrical performance.",
+  "authors": [
+   "Michel Gaglioni Rocha",
+   "Emiliano Rezende Martins"
+  ],
+  "cited_by": 0,
+  "origin": "arxiv"
+ },
+ {
+  "sid": "S22",
+  "title": "Origin of the voltage gap and recombination losses in all-perovskite tandem solar cells",
+  "year": 2025,
+  "venue": "arXiv",
+  "url": "http://arxiv.org/abs/2510.14204v1",
+  "doi": "",
+  "abstract": "All-perovskite tandem solar cells with narrow and wide bandgap perovskite absorbers are promising candidates for low-cost and high efficiency photovoltaic applications. However, the open circuit voltage of typical tandem structures is generally smaller than the sum of the individual voltages in the single-junction form; a quantity we call the voltage gap. Subcell optimization can only begin once nonradiative losses associated with each absorber layer can be properly identified. To address this, we used absolute electroluminescence hyperspectral imaging to construct external radiative efficiency maps of each subcell within the tandem stack and compare these measurements with single junction devices. These measurements were then combined with additional electro-optical characterization and modeling to construct subcell current vs voltage curves. We find that the narrow band gap subcell contributes the most towards the voltage gap and therefore fabrication and processing efforts should focus on reducing nonradiative recombination losses within the narrow band gap absorber.",
+  "authors": [
+   "Hurriyet Yuce-Cakir",
+   "John F. Roller",
+   "Haoran Chen",
+   "Tingting Zhu",
+   "Susanna M. Thon",
+   "Yanfa Yan"
+  ],
+  "cited_by": 0,
+  "origin": "arxiv"
+ },
+ {
+  "sid": "S23",
+  "title": "Advancements in Photovoltaic Cell Materials: Silicon, Organic, and Perovskite Solar Cells",
+  "year": 2024,
+  "venue": "Materials",
+  "url": "https://doi.org/10.3390/ma17051165",
+  "doi": "10.3390/ma17051165",
+  "abstract": "The evolution of photovoltaic cells is intrinsically linked to advancements in the materials from which they are fabricated. This review paper provides an in-depth analysis of the latest developments in silicon-based, organic, and perovskite solar cells, which are at the forefront of photovoltaic research. We scrutinize the unique characteristics, advantages, and limitations of each material class, emphasizing their contributions to efficiency, stability, and commercial viability. Silicon-based cells are explored for their enduring relevance and recent innovations in crystalline structures. Organic photovoltaic cells are examined for their flexibility and potential for low-cost production, while perovskites are highlighted for their remarkable efficiency gains and ease of fabrication. The paper also addresses the challenges of material stability, scalability, and environmental impact, offering a balanced perspective on the current state and future potential of these material technologies.",
+  "authors": [
+   "Abniel Mach\u00edn",
+   "Francisco M\u00e1rquez"
+  ],
+  "cited_by": 356,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S24",
+  "title": "Mixed tin-lead perovskites with balanced crystallization and oxidation barrier for all-perovskite tandem solar cells",
+  "year": 2024,
+  "venue": "Nature Communications",
+  "url": "https://doi.org/10.1038/s41467-024-46679-w",
+  "doi": "10.1038/s41467-024-46679-w",
+  "abstract": "Mixed tin-lead perovskite solar cells have driven a lot of passion for research because of their vital role in all-perovskite tandem solar cells, which hold the potential for achieving higher efficiencies compared to single-junction counterparts. However, the pronounced disparity in crystallization processes between tin-based perovskites and lead-based perovskites, coupled with the easy Sn2+ oxidation, has long been a dominant factor contributing to high defect densities. In this study, we propose a multidimensional strategy to achieve efficient tin-lead perovskite solar cells by employing a functional N-(carboxypheny)guanidine hydrochloride molecule. The tailored N-(carboxypheny)guanidine hydrochloride molecule plays a pivotal role in manipulating the crystallization and grain growth of tin-lead perovskites, while also serving as a preservative to effectively inhibit Sn2+ oxidation, owing to the strong binding between N-(carboxypheny)guanidine hydrochloride and tin (II) iodide and the elevated energy barriers for oxidation. Consequently, single-junction tin-lead cells exhibit a stabilized power conversion efficiency of 23.11% and can maintain 97.45% of their initial value even after 3500 h of shelf storage in an inert atmosphere without encapsulation. We further integrate tin-lead perovskites into two-terminal monolithic all-perovskite tandem cells, delivering a certified efficiency of 27.35%.",
+  "authors": [
+   "Jin Zhou",
+   "Shiqiang Fu",
+   "Shun Zhou",
+   "Lishuai Huang",
+   "Cheng Wang",
+   "Hongling Guan"
+  ],
+  "cited_by": 222,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S25",
+  "title": "Surface chemical polishing and passivation minimize non-radiative recombination for all-perovskite tandem solar cells",
+  "year": 2024,
+  "venue": "Nature Communications",
+  "url": "https://doi.org/10.1038/s41467-024-51703-0",
+  "doi": "10.1038/s41467-024-51703-0",
+  "abstract": "All-perovskite tandem solar cells have shown great promise in breaking the Shockley-Queisser limit of single-junction solar cells. However, the efficiency improvement of all-perovskite tandem solar cells is largely hindered by the surface defects induced non-radiative recombination loss in Sn-Pb mixed narrow bandgap perovskite films. Here, we report a surface reconstruction strategy utilizing a surface polishing agent, 1,4-butanediamine, together with a surface passivator, ethylenediammonium diiodide, to eliminate Sn-related defects and passivate organic cation and halide vacancy defects on the surface of Sn-Pb mixed perovskite films. Our strategy not only delivers high-quality Sn-Pb mixed perovskite films with a close-to-ideal stoichiometric ratio surface but also minimizes the non-radiative energy loss at the perovskite/electron transport layer interface. As a result, our Sn-Pb mixed perovskite solar cells with bandgaps of 1.32 and 1.25 eV realize power conversion efficiencies of 22.65% and 23.32%, respectively. Additionally, we further obtain a certified power conversion efficiency of 28.49% of two-junction all-perovskite tandem solar cells.",
+  "authors": [
+   "Yongyan Pan",
+   "Jianan Wang",
+   "Zhenxing Sun",
+   "Jiaqi Zhang",
+   "Zheng Qiang Zhou",
+   "Chenyang Shi"
+  ],
+  "cited_by": 221,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S26",
+  "title": "Solvent engineering for scalable fabrication of perovskite/silicon tandem solar cells in air",
+  "year": 2024,
+  "venue": "Nature Communications",
+  "url": "https://doi.org/10.1038/s41467-024-49351-5",
+  "doi": "10.1038/s41467-024-49351-5",
+  "abstract": "Perovskite/silicon tandem solar cells hold great promise for realizing high power conversion efficiency at low cost. However, achieving scalable fabrication of wide-bandgap perovskite (~1.68 eV) in air, without the protective environment of an inert atmosphere, remains challenging due to moisture-induced degradation of perovskite films. Herein, this study reveals that the extent of moisture interference is significantly influenced by the properties of solvent. We further demonstrate that n-Butanol (nBA), with its low polarity and moderate volatilization rate, not only mitigates the detrimental effects of moisture in air during scalable fabrication but also enhances the uniformity of perovskite films. This approach enables us to achieve an impressive efficiency of 29.4% (certified 28.7%) for double-sided textured perovskite/silicon tandem cells featuring large-size pyramids (2-3 \u03bcm) and 26.3% over an aperture area of 16 cm2. This advance provides a route for large-scale production of perovskite/silicon tandem solar cells, marking a significant stride toward their commercial viability.",
+  "authors": [
+   "Xuntian Zheng",
+   "Wenchi Kong",
+   "Jin Wen",
+   "Jiajia Hong",
+   "Haowen Luo",
+   "Rui Xia"
+  ],
+  "cited_by": 171,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S27",
+  "title": "Effect of sub-bandgap defects on radiative and non-radiative open-circuit voltage losses in perovskite solar cells",
+  "year": 2024,
+  "venue": "Nature Communications",
+  "url": "https://doi.org/10.1038/s41467-024-45512-8",
+  "doi": "10.1038/s41467-024-45512-8",
+  "abstract": "The efficiency of perovskite solar cells is affected by open-circuit voltage losses due to radiative and non-radiative charge recombination. When estimated using sensitive photocurrent measurements that cover the above- and sub-bandgap regions, the radiative open-circuit voltage is often unphysically low. Here we report sensitive photocurrent and electroluminescence spectroscopy to probe radiative recombination at sub-bandgap defects in wide-bandgap mixed-halide lead perovskite solar cells. The radiative ideality factor associated with the optical transitions increases from 1, above and near the bandgap edge, to ~2 at mid-bandgap. Such photon energy-dependent ideality factor corresponds to a many-diode model. The radiative open-circuit voltage limit derived from this many-diode model enables differentiating between radiative and non-radiative voltage losses. The latter are deconvoluted into contributions from the bulk and interfaces via determining the quasi-Fermi level splitting. The experiments show that while sub-bandgap defects do not contribute to radiative voltage loss, they do affect non-radiative voltage losses.",
+  "authors": [
+   "Guus J. W. Aalbers",
+   "Tom P. A. van der Pol",
+   "Kunal Prasanta Datta",
+   "Willemijn H. M. Remmerswaal",
+   "Martijn M. Wienk",
+   "Ren\u00e9 A. J. Janssen"
+  ],
+  "cited_by": 142,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S28",
+  "title": "Tailoring perovskite crystallization and interfacial passivation in efficient, fully textured perovskite silicon tandem solar cells",
+  "year": 2024,
+  "venue": "Joule",
+  "url": "https://doi.org/10.1016/j.joule.2024.06.018",
+  "doi": "10.1016/j.joule.2024.06.018",
+  "abstract": "Fully textured perovskite silicon tandem solar cells are promising for future low-cost photovoltaic deployment. However, the fill factor and open-circuit voltage of these devices are currently limited by the high density of defects at grain boundaries and at interfaces with charge transport layers. To address this, we devise a strategy to simultaneously enhance perovskite crystallization and passivate the perovskite/C 60 interface. By incorporating urea (CO(NH 2 ) 2 ) as an additive in the solution step of the hybrid evaporation/spin-coating perovskite deposition method, the crystallization kinetics are accelerated, leading to the formation of the desired photoactive phase at room temperature. With that, perovskite films with large grain sizes (>1 \u03bcm) and improved optoelectronic quality are formed at low annealing temperatures (100\u00b0C). Concurrently, remnant urea molecules are expelled at the perovskite surface, which locally displaces the C 60 layer, thus reducing interfacial non-radiative recombination losses. With this strategy, the resulting tandem solar cells achieve 30.0% power conversion efficiency.",
+  "authors": [
+   "Oussama Er\u2010raji",
+   "Mohamed A. A. Mahmoud",
+   "Oliver Fischer",
+   "Alexandra J. Ramadan",
+   "Dmitry Bogachuk",
+   "Alexander Reinholdt"
+  ],
+  "cited_by": 112,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S29",
+  "title": "Advances in Mixed Tin\u2010Lead Narrow\u2010Bandgap Perovskites for Single\u2010Junction and All\u2010Perovskite Tandem Solar Cells",
+  "year": 2024,
+  "venue": "Advanced Materials",
+  "url": "https://doi.org/10.1002/adma.202314341",
+  "doi": "10.1002/adma.202314341",
+  "abstract": "Organic-inorganic metal-halide perovskites have received great attention for photovoltaic (PV) applications owing to their superior optoelectronic properties and the unprecedented performance development. For single-junction PV devices, although lead (Pb)-based perovskite solar cells have achieved 26.1% efficiency, the mixed tin-lead (Sn-Pb) perovskites offer more ideal bandgap tuning capability to enable an even higher performance. The Sn-Pb perovskite (with a bandgap tuned to \u22481.2 eV) is also attractive as the bottom subcell for a tandem configuration to further surpass the Shockley-Queisser radiative limit for the single-junction devices. The performance of the all-perovskite tandem solar cells has gained rapid development and achieved a certified efficiency up to 29.1%. In this article, the properties and recent development of state-of-the-art mixed Sn-Pb perovskites and their application in single-junction and all-perovskite tandem solar cells are reviewed. Recent advances in various approaches covering additives, solvents, interfaces, and perovskite growth are highlighted. The authors also provide the perspective and outlook on the challenges and strategies for further development of mixed Sn-Pb perovskites in both efficiency and stability for PV applications.",
+  "authors": [
+   "Fengjiu Yang",
+   "Kai Zhu"
+  ],
+  "cited_by": 108,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S30",
+  "title": "Triple-junction perovskite\u2013perovskite\u2013silicon solar cells with power conversion efficiency of 24.4%",
+  "year": 2024,
+  "venue": "Energy & Environmental Science",
+  "url": "https://doi.org/10.1039/d3ee03687a",
+  "doi": "10.1039/d3ee03687a",
+  "abstract": "The recent tremendous progress in monolithic perovskite-based double-junction solar cells is just the start of a new era of ultra-high-efficiency multi-junction photovoltaics. We report on triple-junction perovskite-perovskite-silicon solar cells with a record power conversion efficiency of 24.4%. Optimizing the light management of each perovskite sub-cell (\u223c1.84 and \u223c1.52 eV for top and middle cells, respectively), we maximize the current generation up to 11.6 mA cm-2. Key to this achievement was our development of a high-performance middle perovskite sub-cell, employing a stable pure-\u03b1-phase high-quality formamidinium lead iodide perovskite thin film (free of wrinkles, cracks, and pinholes). This enables a high open-circuit voltage of 2.84 V in a triple junction. Non-encapsulated triple-junction devices retain up to 96.6% of their initial efficiency if stored in the dark at 85 \u00b0C for 1081 h.",
+  "authors": [
+   "Hang Hu",
+   "Sophie Xing An",
+   "Yang Li",
+   "Seyedamir Orooji",
+   "Roja Singh",
+   "Fabian Schackmar"
+  ],
+  "cited_by": 96,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S31",
+  "title": "Optoelectrical Modeling of Perovskite/Perovskite/Silicon Triple\u2010Junction Solar Cells: Toward the Practical Efficiency Potential",
+  "year": 2024,
+  "venue": "Solar RRL",
+  "url": "https://doi.org/10.1002/solr.202300887",
+  "doi": "10.1002/solr.202300887",
+  "abstract": "Perovskite\u2010based triple\u2010junction solar cells offer the potential for highly efficient and cost\u2010effective photovoltaic energy conversion. This article aims to provide a roadmap for the optical properties of perovskite/perovskite/silicon triple\u2010junction cells. A comprehensive optoelectrical model for the perovskite/perovskite/silicon structure is developed in Sentaurus TCAD. The optical part of the model is validated by measurements of a triple\u2010junction solar cell. As the electrical characterization is an ongoing process, the electrical properties are assumed to be nonlimiting, which enables us to translate the optical improvement steps into efficiency potentials. A first improvement step lies in adjusting the thicknesses of the perovskite layers to achieve current matching between both perovskite subcells. Using perovskites with bandgaps optimized for planar surfaces, it would be possible to increase the photocurrent density to 13.3 mA cm\u22122 and the efficiency to 41.9%. It is shown that by implementing a fully textured structure and using the best available materials, a short\u2010circuit current of 14.1 mA cm\u22122 and an open\u2010circuit voltage of 3.48 V with an efficiency of 44.3% are possible assuming idealized electrical properties. This can be regarded as a practical efficiency potential for this kind of triple\u2010junction technology.",
+  "authors": [
+   "Luis Restat",
+   "Christoph A. Messmer",
+   "Maryamsadat Heydarian",
+   "Minasadat Heydarian",
+   "Jonas Sch\u00f6n",
+   "Martin C. Schubert"
+  ],
+  "cited_by": 38,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S32",
+  "title": "Four-Terminal Perovskite/Perovskite/Silicon Triple-Junction Tandem Solar Cells with over 30% Power Conversion Efficiency",
+  "year": 2024,
+  "venue": "ACS Energy Letters",
+  "url": "https://doi.org/10.1021/acsenergylett.4c01292",
+  "doi": "10.1021/acsenergylett.4c01292",
+  "abstract": "The first four-terminal perovskite/perovskite/silicon triple-junction tandem solar cells are reported, with the device structure comprising a perovskite single-junction top cell and monolithic perovskite/silicon tandem bottom cell, yielding a 31.5% power conversion efficiency. Key to this result was the hole-transporting-layer engineering of the top cell, which led to enhanced performance and reproducibility of the 1 cm 2 semitransparent inverted perovskite solar cells.",
+  "authors": [
+   "Fuzong Xu",
+   "Jiang Liu",
+   "Lujia Xu",
+   "Arsalan Razzaq",
+   "Xuechun Zhang",
+   "Erkan Ayd\u0131n"
+  ],
+  "cited_by": 36,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S33",
+  "title": "Molecular Synergistic Effect for High Efficiency Monolithic Perovskite/Perovskite/Silicon Triple\u2010Junction Tandem Solar Cells",
+  "year": 2024,
+  "venue": "Advanced Energy Materials",
+  "url": "https://doi.org/10.1002/aenm.202402491",
+  "doi": "10.1002/aenm.202402491",
+  "abstract": "Perovskite/perovskite/silicon triple\u2010junction tandem solar cells (TSCs) hold promise for high power conversion efficiencies (PCE). However, the efficiency is still relatively low due to the non\u2010radiative recombination losses in wide\u2010bandgap top cells. These losses, attributed to the interface defect states and energy level mismatches, present considerable challenges to realizing high\u2010performance and stable TSCs. Here, the molecular synergistic effect (MSE) is exploited to passivate interface in 1.95 eV top cells. Piperazine\u20101\u2010carboxamide hydrochloride (PCACl) is combined, which possesses strong dipole moments and passivating functional groups that can bind with two neighboring uncoordinated lead ions and form hydrogen bonds with halide atoms at perovskite surface, with 1,3\u2010propane\u2010diammonium iodide, which can reduce interface recombination through field\u2010effect passivation. The MSE enabled by PCACl and PDAI2 facilitates excellent energy level alignment and reduces non\u2010radiative recombination losses and light\u2010induced phase segregation. Finally, the target perovskite/perovskite/silicon triple\u2010junction TSC obtains an open\u2010circuit voltage of 3.07 V and a champion PCE of 25.2% (for a 1.035 cm2 aperture area).",
+  "authors": [
+   "Tianshi Ye",
+   "Liang Qiao",
+   "Tao Wang",
+   "Pengshuai Wang",
+   "Lin Zhang",
+   "Ruitian Sun"
+  ],
+  "cited_by": 33,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S34",
+  "title": "High Open\u2010Circuit Voltage Wide\u2010Bandgap Perovskite Solar Cell with Interface Dipole Layer",
+  "year": 2024,
+  "venue": "Small",
+  "url": "https://doi.org/10.1002/smll.202404784",
+  "doi": "10.1002/smll.202404784",
+  "abstract": "Wide-bandgap perovskite solar cells (PSCs) with high open-circuit voltage (Voc) represent a compelling and emerging technological advancement in high-performing perovskite-based tandem solar cells. Interfacial engineering is an effective strategy to enhance Voc in PSCs by tailoring the energy level alignments between the constituent layers. Herein, n-type quinoxaline-phosphine oxide-based small molecules with strong dipole moments is designed and introduce them as effective cathode interfacial layers. Their strong dipole effect leads to appropriate energy level alignment by tuning the work function of the Ag electrode to form an ohmic contact and enhance the built-in potential within the device, thereby improving charge-carrier transport and mitigating charge recombination. The organic interfacial layer-modified wide-bandgap PSCs exhibit a high Voc of 1.31 V (deficit of <0.44 V) and a power conversion efficiency (PCE) of 20.3%, significantly improved from the device without an interface dipole layer (Voc of 1.26 V and PCE of 16.7%). Furthermore, the hydrophobic characteristics of the small molecules contribute to improved device stability, retaining 95% of the initial PCE after 500 h in ambient air.",
+  "authors": [
+   "Jihyeon Heo",
+   "Juan Anthony Prayogo",
+   "Seok Woo Lee",
+   "Hansol Park",
+   "Senthilkumar Muthu",
+   "JeeHee Hong"
+  ],
+  "cited_by": 19,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S35",
+  "title": "Overcoming the Open-Circuit Voltage Losses in Narrow Bandgap Perovskites for All-Perovskite Tandem Solar Cells",
+  "year": 2024,
+  "venue": "ACS Materials Letters",
+  "url": "https://doi.org/10.1021/acsmaterialslett.4c01699",
+  "doi": "10.1021/acsmaterialslett.4c01699",
+  "abstract": "Narrow-bandgap (NBG) perovskite solar cells based on tin-lead mixed perovskite absorbers suffer from significant open-circuit voltage (V OC) losses due primarily to a high defect density and charge carrier recombination at the device interfaces. In this study, the V OC losses in NBG perovskite single junction cells (E g = 1.21 eV) are addressed. The optimized NBG subcell is then used to fabricate highly efficient all-perovskite tandem solar cells (TSCs). The improvement in the V OC is achieved via the addition of a thin poly(triarylamine) interlayer between the poly(3,4-ethylenedioxythiophene) poly(styrenesulfonate) (PEDOT:PSS)-based hole transport layer (HTL) and the NBG perovskite. The optimal bilayer HTL results in a champion power conversion efficiency (PCE) of 20.3%, compared to 17.8% of the PEDOT:PSS-based control device. The V OC improvement of the single-junction NBG cell is also successfully transferred to all-perovskite TSC, resulting in a high V OC of 2.00 V and a PCE of 25.1%.",
+  "authors": [
+   "Yekitwork Abebe Temitmie",
+   "Muhammad Irfan Haider",
+   "Daniele T. Cuzzup\u00e8",
+   "Lucia Vittoria Mercaldo",
+   "Stefan Kraner",
+   "Paola Delli Veneri"
+  ],
+  "cited_by": 18,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S36",
+  "title": "Additive engineering for efficient wide-bandgap perovskite solar cells with low open-circuit voltage losses",
+  "year": 2024,
+  "venue": "Frontiers in Chemistry",
+  "url": "https://doi.org/10.3389/fchem.2024.1441057",
+  "doi": "10.3389/fchem.2024.1441057",
+  "abstract": "High-performance wide-bandgap (WBG) perovskite solar cells are used as top cells in perovskite/silicon or perovskite/perovskite tandem solar cells, which possess the potential to overcome the Shockley-Queisser limitation of single-junction perovskite solar cells (PSCs). However, WBG perovskites still suffer from severe nonradiative recombination and large open-circuit voltage (Voc) losses, which restrict the improvement of PSC performance. Herein, we introduce 3,3'-diethyl-oxacarbo-cyanine iodide (DiOC2(3)) and multifunctional groups (C=N, C=C, C-O-C, C-N) into perovskite precursor solutions to simultaneously passivate deep level defects and reduce recombination centers. The multifunctional groups in DiOC2(3) coordinate with free Pb2+ at symmetric sites, passivating Pb vacancy defects, effectively suppressing nonradiative recombination, and maintaining considerable stability. The results reveal that the power conversion efficiency (PCE) of the 1.68 eV WBG perovskite solar cell with an inverted structure increases from 18.51% to 21.50%, and the Voc loss is only 0.487 V. The unpackaged device maintains 95% of its initial PCE after 500 h, in an N2 environment at 25\u00b0C.",
+  "authors": [
+   "Xixi Yu",
+   "Huxue He",
+   "Yunuo Hui",
+   "Hua Wang",
+   "Xing Zhu",
+   "Shaoyuan Li"
+  ],
+  "cited_by": 12,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S37",
+  "title": "Open-circuit voltage deficits in Tin-based perovskite solar cells",
+  "year": 2024,
+  "venue": "Journal of Physics: Condensed Matter",
+  "url": "https://doi.org/10.1088/1361-648x/ad5ad0",
+  "doi": "10.1088/1361-648x/ad5ad0",
+  "abstract": "The power conversion efficiency of Pb-based single-junction perovskite solar cells (PSCs) has surpassed 26%; however, the biocompatibility concerns associated with Pb pose threats to both the environment and living organisms. Consequently, the development of Pb-free PSCs is imperative. Among the various alternatives to Pb-based PSCs, Sn-based PSCs have exhibited outstanding optoelectronic properties, showing great potential for large-scale manufacturing and commercialization. Nevertheless, there remains a significant efficiency gap between Sn-based and Pb-based PSCs. The disparity primarily stems from substantial open-circuit voltage (VOC) deficits in Sn-based PSCs, typically ranging from 0.4 to 0.6 V. The main reason ofVOCdeficits is severe non-radiative recombination losses, which are caused by the uncontrolled crystallization kinetics of Sn halide perovskites and the spontaneous oxidation of Sn2+. This review summarizes the reasons forVOCdeficits in Sn-based PSCs, and the corresponding strategies to mitigate these issues. Additionally, it outlines the persistent challenges and future prospects for Sn-based PSCs, providing guidance to assist researchers in developing more efficient and stable Sn-based perovskites.",
+  "authors": [
+   "Xue Ma",
+   "Ning Wang"
+  ],
+  "cited_by": 2,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S38",
+  "title": "Diamine Surface Passivation and Post-Annealing Enhance Performance of Silicon-Perovskite Tandem Solar Cells",
+  "year": 2024,
+  "venue": "arXiv",
+  "url": "http://arxiv.org/abs/2411.18756v2",
+  "doi": "",
+  "abstract": "We show that the use of 1,3-diaminopropane (DAP) as a chemical modifier at the perovskite/electron-transport layer (ETL) interface enhances the power conversion efficiency (PCE) of 1.7 eV bandgap FACs mixed-halide perovskite single-junction cells, primarily by boosting the open-circuit voltage (VOC) from 1.06 V to 1.15 V. Adding a post-processing annealing step after C60 evaporation, further improves the fill factor (FF) by 20% from the control to the DAP + post-annealing devices. Using hyperspectral photoluminescence microscopy, we demonstrate that annealing helps improve compositional homogeneity at the top and bottom interfaces of the solar cell, which prevents detrimental bandgap pinning in the devices and improves C60 adhesion. Using time-of-flight secondary ion mass spectrometry, we show that DAP reacts with formamidinium present near the surface of the perovskite lattice to form a larger molecular cation, 1,4,5,6-tetrahydropyrimidinium (THP) that remains at the interface. Combining the use of DAP and the annealing of C60 interface, we fabricate Si-perovskite tandems with PCE of 25.29%, compared to 23.26% for control devices. Our study underscores the critical role of chemical reactivity and thermal post-processing of the C60/Lewis-base passivator interface in minimizing device losses and advancing solar-cell performance of wide-bandgap mixed-cation mixed-halide perovskite for tandem application.",
+  "authors": [
+   "Margherita Taddei",
+   "Hannah Contreras",
+   "Hai-Nam Doan",
+   "Declan P. McCarthy",
+   "Seongrok Seo",
+   "Robert J. E. Westbrook"
+  ],
+  "cited_by": 0,
+  "origin": "arxiv"
+ },
+ {
+  "sid": "S39",
+  "title": "Interface engineering for high-performance, triple-halide perovskite\u2013silicon tandem solar cells",
+  "year": 2023,
+  "venue": "Science",
+  "url": "https://doi.org/10.1126/science.adf5872",
+  "doi": "10.1126/science.adf5872",
+  "abstract": "Improved stability and efficiency of two-terminal monolithic perovskite-silicon tandem solar cells will require reductions in recombination losses. By combining a triple-halide perovskite (1.68 electron volt bandgap) with a piperazinium iodide interfacial modification, we improved the band alignment, reduced nonradiative recombination losses, and enhanced charge extraction at the electron-selective contact. Solar cells showed open-circuit voltages of up to 1.28 volts in p-i-n single junctions and 2.00 volts in perovskite-silicon tandem solar cells. The tandem cells achieve certified power conversion efficiencies of up to 32.5%.",
+  "authors": [
+   "Silvia Mariotti",
+   "Eike K\u00f6hnen",
+   "Florian Scheler",
+   "K\u00e1ri Sveinbj\u00f6rnsson",
+   "Lea Zimmermann",
+   "Manuel Piot"
+  ],
+  "cited_by": 684,
+  "origin": "openalex"
+ },
+ {
+  "sid": "S40",
+  "title": "Recent Advances in Wide-Bandgap Organic\u2013Inorganic Halide Perovskite Solar Cells and Tandem Application",
+  "year": 2023,
+  "venue": "Nano-Micro Letters",
+  "url": "https://doi.org/10.1007/s40820-023-01040-6",
+  "doi": "10.1007/s40820-023-01040-6",
+  "abstract": "Perovskite-based tandem solar cells have attracted increasing interest because of its great potential to surpass the Shockley-Queisser limit set for single-junction solar cells. In the tandem architectures, the wide-bandgap (WBG) perovskites act as the front absorber to offer higher open-circuit voltage (VOC) for reduced thermalization losses. Taking advantage of tunable bandgap of the perovskite materials, the WBG perovskites can be easily obtained by substituting halide iodine with bromine, and substituting organic ions FA and MA with Cs. To date, the most concerned issues for the WBG perovskite solar cells (PSCs) are huge VOC deficit and severe photo-induced phase separation. Reducing VOC loss and improving photostability of the WBG PSCs are crucial for further efficiency breakthrough. Recently, scientists have made great efforts to overcome these key issues with tremendous progresses. In this review, we first summarize the recent progress of WBG perovskites from the aspects of compositions, additives, charge transport layers, interfaces and preparation methods. The key factors affecting efficiency and stability are then carefully discussed, which would provide decent guidance to develop highly efficient and stable WBG PSCs for tandem application.",
+  "authors": [
+   "Ting Nie",
+   "Zhimin Fang",
+   "Xiaodong Ren",
+   "Yuwei Duan",
+   "Shengzhong Frank Liu"
+  ],
+  "cited_by": 273,
+  "origin": "openalex"
+ }
+]

@@ -1,0 +1,98 @@
+{
+ "candidates": [
+  {
+   "name": "Double-sided Cl-enriched wide-gap skin (about 1.72 eV at both contacts, 1.65-1.68 eV bulk) wide-bandgap top cell for 1 cm2 monolithic 2T perovskite/SHJ tandem, Voc-first",
+   "mechanism": "[hypothesis] The largest remaining gap to the 2T radiative limit is Voc (about 0.3 V: 1.995 V record [unverified JV] vs about 2.31 V detailed balance, computed by grok and not yet rerun), not FF (record FF about 85.3%, near the photoshunt-saturated ceiling of S6). A thin Cl-rich wider-gap layer at the hole-side and electron-side interfaces, made by combining a CsCl seed (S20), TAACl halide locking (S9) and piperazinium-chloride diffusion (S11, S13), would give minority-carrier mirror barriers. Interface SRH dark current would fall by at most exp(-dEg/kT) (about 22x for 80 meV) while bulk absorption and current matching are kept. Steelman for plain passivation (S5, S13): that already gave +100 mV QFLS; the skin only helps if interface SRH still dominates after it.",
+   "expected_gain": "[hypothesis] +0.6 to +1.1 abs. points vs the live 35.5% record (about 36.1-36.6%), and +1.2 to +1.7 vs the pack's 34.9%. This comes from +40 to +60 mV tandem Voc at fixed Jsc/FF (opus checked the arithmetic: +59 mV gives 36.64%). Medium-low confidence. Falsified if the skin adds an extraction barrier that costs more than 1 abs. point of FF, or if interface SRH is under 50% of the top-cell non-radiative loss.",
+   "test": "Detailed-balance plus realistic-loss 2T solver calibrated to 1.995 V / 20.91 mA/cm2 / 85.3%. Write J0_top = J0_rad(Eg_bulk) + J0_SRH_bulk + J0_SRH_surf*exp(-dEg/kT), with the radiative floor enforced. Sweep dEg 0-90 meV and surface share of SRH 50-85%; add a series-resistance penalty for the skin of 0-0.5 ohm cm2. Report Voc, FF and PCE vs 35.5% and 34.9%.",
+   "key_terms": [
+    "graded bandgap wide bandgap perovskite interface Cl enrichment",
+    "minority carrier mirror perovskite solar cell",
+    "CsCl seed layer textured perovskite silicon tandem",
+    "piperazinium chloride dual interface perovskite tandem Voc"
+   ],
+   "sources": [
+    "S5",
+    "S7",
+    "S9",
+    "S11",
+    "S13",
+    "S20"
+   ]
+  },
+  {
+   "name": "Bandgap retune of the top cell aware of photon recycling and luminescent coupling at STC",
+   "mechanism": "[hypothesis] Once top-cell ERE rises, a top cell with high internal reflectance and low parasitic absorption recycles photons, which lifts Voc. Emitted light that escapes toward silicon (luminescent coupling, S17) refills a bottom-limited Si cell (S6), so a slightly wider top bandgap could gain Voc without losing matched current. S17 uses luminescent coupling only for energy yield, not as an STC design variable. There is a tension: more internal recycling can reduce coupling into Si (grok cites Xu et al. 2024 with over 85% coupling [unverified]).",
+   "expected_gain": "[hypothesis] +0.3 to +0.8 abs. points vs 35.5%, and only if top ERE reaches at least about 5%. Low-medium confidence. Falsified if top-cell EL-EQE stays below 2%, or if the wider bandgap loses more matched Jsc than the Voc it gains.",
+   "test": "2T detailed-balance solver with top ERE 0.5-20%, luminescent coupling 0-0.85 counting only radiative top-cell current, and Eg_top 1.64-1.76 eV. Find the PCE-optimal Eg_top for each (ERE, coupling) pair and compare with the 1.68-1.69 eV baseline.",
+   "key_terms": [
+    "luminescent coupling perovskite silicon tandem STC efficiency",
+    "photon recycling wide bandgap perovskite tandem Voc",
+    "external radiative efficiency perovskite silicon tandem",
+    "top cell bandgap optimization luminescent coupling"
+   ],
+   "sources": [
+    "S6",
+    "S13",
+    "S17"
+   ]
+  },
+  {
+   "name": "Ultrathin or fullerene-free electron contact with ALD-damage protection on a 35%-class 2T stack",
+   "mechanism": "[hypothesis] C60 absorbs parasitically below about 550 nm and adds interface recombination. Replacing it with an ultrathin fullerene film or a band-aligned ALD oxide such as ZnSnOx, protected by a hydrophobic 1D layer (S4-style) or a polymer layer against ALD damage, recovers blue current and may raise extraction mobility against photoshunt (S6). Novelty is weak: grok reports this is published outside the pack (Huang 2026, +0.24 mA/cm2; Lu 2026) [unverified by opus]. It is new only relative to the evidence pack.",
+   "expected_gain": "[hypothesis] +0.2 to +0.5 abs. points vs 35.5% (+0.24 mA/cm2 gives 35.99%, arithmetic checked). Jsc headroom is limited by the matched current at Eg_top of about 1.69 eV (about 21.1 mA/cm2 per grok), so the 1.7-2.8 point gains proposed earlier are not supported. Falsified if the replacement costs at least 20 mV Voc or more than 1 ohm cm2 Rs.",
+   "test": "Start from the calibrated JV; add 0-0.5 mA/cm2 Jsc, a Voc penalty of 0-40 mV, and top-cell shunt conductance under light of 0-1 mS/cm2. Cap Jsc at the detailed-balance matched current for Eg_top 1.67-1.72 eV.",
+   "key_terms": [
+    "ultrathin C60 perovskite silicon tandem",
+    "fullerene-free electron transport layer inverted perovskite tandem",
+    "ALD ZnSnO electron contact perovskite",
+    "photoshunt fill factor perovskite silicon tandem"
+   ],
+   "sources": [
+    "S1",
+    "S4",
+    "S6",
+    "S12",
+    "S21"
+   ]
+  },
+  {
+   "name": "Low-index valley-fill or index-graded TCO-free recombination interlayer for more Si current in textured 2T tandems",
+   "mechanism": "[hypothesis] Two ideas are merged: grok's SiOx-nanoparticle valley fill (taken from 3J work by Artuk 2026 [unverified]) and gemini-carbon's graded TCO-free interconnect (S2 lists TCO-free interconnects; S5 suggests index-matched interlayers). The aim is less reflection at the perovskite/Si index step and less free-carrier absorption in the 800-1200 nm range, which raises Si current in a cell limited by its silicon bottom cell (S6). nc-SiOx interconnects date to 2019 (grok, unverified), so only the textured 2T plus valley-fill combination may be new.",
+   "expected_gain": "[hypothesis] +0.2 to +0.6 abs. points vs 35.5% if Si Jsc rises by 0.2-0.4 mA/cm2 at fixed Voc/FF. Low-medium confidence, because textured cells at the 35% level may have little reflection left to remove. Falsified if EQE shows no NIR gain or if FF falls by more than 0.5 abs. points.",
+   "test": "Transfer-matrix or EQE-based optical step feeding the 2T solver: insert a low-index or graded layer (n 1.4-3.5, 0-100 nm), add NIR free-carrier loss of 0-2%, enforce series current matching, and sweep interconnect Rs 0-0.6 ohm cm2.",
+   "key_terms": [
+    "SiOx nanoparticle interlayer perovskite silicon tandem",
+    "TCO-free recombination junction perovskite silicon tandem",
+    "refractive index matched interlayer textured tandem",
+    "NIR parasitic absorption recombination junction tandem"
+   ],
+   "sources": [
+    "S2",
+    "S5",
+    "S6",
+    "S8",
+    "S21"
+   ]
+  },
+  {
+   "name": "Plasmon-free interconnect with better middle-cell current for perovskite/perovskite/Si triple junctions (separate 3J class)",
+   "mechanism": "[hypothesis] Real 3J cells (27.06% S14; above 30% S16; 30.02% Artuk 2026 [unverified]) lose current to plasmonic Au-nanoparticle interconnects (S14) and to an under-filled middle cell. Plasmon-free transparent interconnects and a thicker or narrower-gap middle absorber move each subcell toward the about 14.4 mA/cm2 detailed-balance optimum (2.00/1.50/1.12 eV; 49.5% limit, computed by grok and not rerun). This is judged against the 3J class, not the 2T record.",
+   "expected_gain": "[hypothesis] +2 to +5 abs. points vs the 3J class (about 30%). Simple Jsc scaling at fixed Voc/FF gives about 34.8%, still below the 35.5% 2T record, so beating 2T in the near term is speculation. Lower confidence (plus or minus 2 points). Falsified if middle Jsc stays below 13 mA/cm2 or total interconnect Rs is above 1.5 ohm cm2.",
+   "test": "3J series detailed-balance solver calibrated to S14 (27.06%, 3.16 V). Remove Au-nanoparticle optical loss, sweep middle Jsc 12.4-14.4 mA/cm2, top ERE 1e-4 to 1e-2 and two-interconnect Rs 0.5-2.5 ohm cm2, and compare with 30% (3J class) and 35.5% (2T).",
+   "key_terms": [
+    "perovskite perovskite silicon triple junction middle cell current",
+    "plasmon-free recombination layer triple junction",
+    "triple junction perovskite silicon interconnect resistance",
+    "wide bandgap 2.0 eV perovskite top cell triple junction"
+   ],
+   "sources": [
+    "S4",
+    "S14",
+    "S15",
+    "S16",
+    "S20"
+   ]
+  }
+ ]
+}

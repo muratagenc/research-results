@@ -1,0 +1,14 @@
+{
+ "metric": "Power conversion efficiency (PCE) under AM1.5G 1-sun STC within matched device architecture and area class",
+ "unit": "%",
+ "better": "higher",
+ "queries": [
+  "Solar cell efficiency tables Green perovskite silicon tandem certified",
+  "monolithic perovskite silicon tandem solar cell record PCE",
+  "perovskite perovskite silicon triple junction solar cell efficiency",
+  "all-perovskite tandem solar cell certified efficiency",
+  "wide bandgap perovskite open-circuit voltage deficit external radiative efficiency"
+ ],
+ "simulatable": true,
+ "test_idea": "Integrate a tabulated AM1.5G spectrum in a stdlib-only detailed-balance and single-diode solver incorporating Rau external radiative efficiency Voc loss, sub-unity EQE, parasitic/resistive losses, and 2T current matching, calibrated first against R\u00fchle's single-junction SQ limits. Compare the candidate bandgap/absorber stack against the current same-class champion under identical swept loss parameters to test whether the candidate delivers robust efficiency headroom."
+}

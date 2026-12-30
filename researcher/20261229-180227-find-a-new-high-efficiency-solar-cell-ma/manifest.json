@@ -1,0 +1,75 @@
+{
+ "goal": "Find a new high-efficiency solar cell material or device structure, based on the latest published research (2023-2026), that could beat today's best reported power conversion efficiency for its class; test the top candidate with a small physical simulation model (e.g. detailed-balance / Shockley-Queisser style with realistic losses).",
+ "started": "2026-12-29T18:02:27",
+ "steps": {
+  "plan": "2026-12-29T18:34:26",
+  "search": "2026-12-29T18:34:34",
+  "sota": "2026-12-29T18:46:50",
+  "candidates": "2026-12-29T19:31:18",
+  "novelty": "2026-12-29T19:31:19",
+  "model": "2026-12-29T19:45:59",
+  "audit": "2026-12-29T20:02:26",
+  "test": "2026-12-29T20:02:26"
+ },
+ "team": {
+  "cmd": [
+   "python3",
+   "dtv8.py"
+  ],
+  "brainstorm": true
+ },
+ "code_sha": "8eaae01a61781a68",
+ "team_calls": 8,
+ "cache_log_tail": [
+  {
+   "url": "https://api.openalex.org/works?search=Solar+cell+efficiency+tables+Green+perovskite+silicon+tandem+certified&filter=from_publication_date%3A2023-01-01%2Cis_retracted%3Afalse&per-page=12&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Cis_retracted",
+   "cached": false
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=all%3ASolar+AND+all%3Acell+AND+all%3Aefficiency+AND+all%3Atables+AND+all%3AGreen&sortBy=submittedDate&sortOrder=descending&max_results=6",
+   "cached": false
+  },
+  {
+   "url": "https://api.openalex.org/works?search=monolithic+perovskite+silicon+tandem+solar+cell+record+PCE&filter=from_publication_date%3A2023-01-01%2Cis_retracted%3Afalse&per-page=12&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Cis_retracted",
+   "cached": false
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=all%3Amonolithic+AND+all%3Aperovskite+AND+all%3Asilicon+AND+all%3Atandem+AND+all%3Asolar&sortBy=submittedDate&sortOrder=descending&max_results=6",
+   "cached": false
+  },
+  {
+   "url": "https://api.openalex.org/works?search=perovskite+perovskite+silicon+triple+junction+solar+cell+efficiency&filter=from_publication_date%3A2023-01-01%2Cis_retracted%3Afalse&per-page=12&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Cis_retracted",
+   "cached": false
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=all%3Aperovskite+AND+all%3Aperovskite+AND+all%3Asilicon+AND+all%3Atriple+AND+all%3Ajunction&sortBy=submittedDate&sortOrder=descending&max_results=6",
+   "cached": false
+  },
+  {
+   "url": "https://api.openalex.org/works?search=all-perovskite+tandem+solar+cell+certified+efficiency&filter=from_publication_date%3A2023-01-01%2Cis_retracted%3Afalse&per-page=12&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Cis_retracted",
+   "cached": false
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=all%3Aall-perovskite+AND+all%3Atandem+AND+all%3Asolar+AND+all%3Acell+AND+all%3Acertified&sortBy=submittedDate&sortOrder=descending&max_results=6",
+   "cached": false
+  },
+  {
+   "url": "https://api.openalex.org/works?search=wide+bandgap+perovskite+open-circuit+voltage+deficit+external+radiative+efficiency&filter=from_publication_date%3A2023-01-01%2Cis_retracted%3Afalse&per-page=12&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Cis_retracted",
+   "cached": false
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=all%3Awide+AND+all%3Abandgap+AND+all%3Aperovskite+AND+all%3Aopen-circuit+AND+all%3Avoltage&sortBy=submittedDate&sortOrder=descending&max_results=6",
+   "cached": false
+  },
+  {
+   "url": "https://api.openalex.org/works?search=graded+bandgap+wide+bandgap+perovskite+interface+Cl+enrichment+minority+carrier+mirror+perovskite+solar+cell+CsCl+seed+layer+textured+perovskite+silicon+tandem+piperazinium+chloride+dual+interface+perovskite+tandem+Voc&filter=from_publication_date%3A2016-01-01%2Cis_retracted%3Afalse&per-page=20&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Cis_retracted",
+   "cached": false
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=all%3Agraded+AND+all%3Abandgap+AND+all%3Awide+AND+all%3Abandgap+AND+all%3Aperovskite&sortBy=submittedDate&sortOrder=descending&max_results=10",
+   "cached": false
+  }
+ ],
+ "finished": "2026-12-29T20:02:26",
+ "outcome": "AUDIT_FAILED"
+}
