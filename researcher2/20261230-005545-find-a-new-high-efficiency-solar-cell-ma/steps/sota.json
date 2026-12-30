@@ -1,0 +1,79 @@
+{
+ "sota": {
+  "best": {
+   "value": 33.1,
+   "unit": "%",
+   "approach": "Inverted ~1.67 eV WBG perovskite/silicon 2T tandem with noncoplanar multidentate TTA co-assembled with Me-4PACz at the buried SAM/perovskite interface (Science Advances 2026). In-lab champion 33.3%; independently certified 33.1%. Reviews mention certified PSTSCs approaching ~35% without a named device, area, or exact number [S9]; [S20] says approaching 35% without certification language. Neither those reviews nor [S15] state 1 cm\u00b2 designated area or AM1.5G/298 K [unverified vs metric protocol]. No later specific certified tandem number in the pack supersedes [S15].",
+   "sources": [
+    "S15"
+   ],
+   "quote": "the perovskite/silicon tandem devices based on this strategy achieve a PCE of 33.3% (certified at 33.1%)"
+  },
+  "claims": [
+   {
+    "text": "Highest specific independently confirmed monolithic perovskite/silicon tandem PCE in the pack: 33.3% in-lab, certified 33.1% [S15].",
+    "sources": [
+     "S15"
+    ]
+   },
+   {
+    "text": "Field reviews: certified PSTSC PCEs approaching approximately 35% [S9]; monolithic perovskite-silicon tandems approaching 35% without certification language in-sentence [S20]. Not a named device or exact certified value.",
+    "sources": [
+     "S9",
+     "S20"
+    ]
+   },
+   {
+    "text": "KOCN in 1.67 eV WBG perovskite: single-junction 23.60% (Voc 1.263 V, FF 84.39%) and 31.10% two-terminal PSTSC; not stated certified [S4].",
+    "sources": [
+     "S4"
+    ]
+   },
+   {
+    "text": "Two-step thermal evaporation\u2013close-space sublimation perovskite-silicon tandems: stabilized efficiencies >29% [S10].",
+    "sources": [
+     "S10"
+    ]
+   },
+   {
+    "text": "Out-of-class (not perovskite-silicon 2T): rigid perovskite/organic 26.0% and flexible 22.1% [S2]; perovskite-organic 26.3% (certified 25.6%) [S6]; all-perovskite 2T 28.63% [S18].",
+    "sources": [
+     "S2",
+     "S6",
+     "S18"
+    ]
+   },
+   {
+    "text": "WBG single-junctions in-pack: 23.7% at ~1.67 eV [S15]; 20.4% at 1.83 eV [S2]; 20.75% at 1.77 eV [S18]; 18.9% with Voc 1.41 V [S6]. Hybrid single-junction PSCs above 27% [S5]; dual-cation passivation 25.11% (Voc 1.23 V) [S19].",
+    "sources": [
+     "S15",
+     "S2",
+     "S18",
+     "S6",
+     "S5",
+     "S19"
+    ]
+   },
+   {
+    "text": "Certified TOPCon-based perovskite/silicon tandems still lag SHJ-based tandems; no numeric record given [S7]. Triple-junction sources [S14][S21][S22][S23] provide no PCE numbers in the supplied abstracts.",
+    "sources": [
+     "S7",
+     "S14",
+     "S21",
+     "S22",
+     "S23"
+    ]
+   }
+  ]
+ },
+ "citations": {
+  "unknown_ids": [],
+  "uncited_claims": [],
+  "not_in_abstract": [
+   "claims[4]: 2 not found in S2, S6, S18",
+   "claims[4]: 2 not found in S2, S6, S18"
+  ],
+  "baseline_verified": true,
+  "problems": []
+ }
+}

@@ -1,0 +1,280 @@
+{
+ "baseline_world": 33.07994683702187,
+ "reported_baseline": 33.1,
+ "rows": [
+  {
+   "name": "HTL201:TTA co-assembled hole-selective SAM on the S15 textured SHJ tandem",
+   "efficiency": 33.381338044634106,
+   "problems": [],
+   "gain": 0.3013912076122338,
+   "verdict": "NO_EVIDENCE"
+  },
+  {
+   "name": "Oxalatoborate (Na[B(C2O4)F2]) bulk additive in the TTA-buried 1.67 eV top cell",
+   "efficiency": 33.4155234057736,
+   "problems": [],
+   "gain": 0.33557656875172626,
+   "verdict": "NO_EVIDENCE"
+  },
+  {
+   "name": "Mobile-ion density reduction plus photoshunt-aware co-optimisation of bandgap, thickness and current mismatch",
+   "efficiency": 33.07994683702187,
+   "problems": [],
+   "gain": 0.0,
+   "verdict": "NO_EVIDENCE"
+  },
+  {
+   "name": "Br-rich halide-inverted surface skin (CsF-type) at the perovskite/C60 interface of the S15 stack",
+   "efficiency": 33.61179197441256,
+   "problems": [],
+   "gain": 0.5318451373906896,
+   "verdict": "BETTER_IN_WORLD"
+  },
+  {
+   "name": "Electron-permeable dipolar n-interlayer replacing most of the C60, under a plasma-free SnOx buffer (repaired #i56)",
+   "efficiency": 33.042102125440174,
+   "problems": [],
+   "gain": -0.03784471158169822,
+   "verdict": "NO_EVIDENCE"
+  }
+ ],
+ "calibration_error": 0.020053162978129535,
+ "gain_floor": 0.5,
+ "verdict": "AUDIT_FAILED",
+ "why": "after one fix round: Candidate 5 is named an electron-permeable dipolar n-interlayer under plasma-free SnOx, but the config models Huang PMMA/1 nm C60 under ALD: ere 0.001 encodes Huang residual ALD Voc loss, which the named mechanism does not cause; Candidate 5 cuts broadband parasitic_absorption from 0.04 to 0.029 and leaves absorbed_fraction at 0.93; C60 loss is blue, Huang rematched by thinning perovskite, and the scalar cut also frees NIR light the mechanism does not free; Candidate 5 r_s 3.1 has a sourced direction (Huang: thinner C60 raises Rs) but no sourced magnitude; Candidate 3 JSON is identical to the baseline; the mechanism is not expressible and must remain NOT_TESTED rather than a scored 0 pp result; Candidate 4 ere 0.0066 and sensitivity 0.0194 transfer a 1.79 eV single-junction CsF gain to a 1.67 eV TTA tandem; 0.0194 exceeds Li champion absolute ERE on a 1.50-1.51 V radiative-Voc hand estimate; Candidate 2 ere 0.0044 is a chosen x2 with no within-study control Voc; Chen 1.974 V / 20.14 mA/cm2 / FF 86.22% is confirmed only in a CSPV abstract, not the EES PDF",
+ "world": {
+  "name": "solar.cell",
+  "version": "1.2",
+  "hash": "91f3d39dc5a761e2",
+  "status": "calibrated on averages (5 PASS, 2 FAIL kept on record); little per-module skill",
+  "calibration": {
+   "Shockley-Queisser limit, AM1.5G": "PASS (33.77 % at 1.34 eV; literature 33.7 %)",
+   "c-Si dVoc/dT, 498 hold-out modules (v1)": "PASS on the rule (median +0.13 mV/K); no per-module skill (r = -0.29)",
+   "c-Si dVoc/dT, 396 fresh modules (v1.1, Si diffusion dark current)": "PASS (median -0.04 mV/K, rel. MAE 7.9 %); skill vs constant predictor: barely (MAE 0.161 vs 0.169, r = 0.17)",
+   "NOCT heat balance, 500 modules": "PASS (45.3 C vs measured median 46.2 C, MAE 1.6 C)",
+   "PTC/STC field power, 298 modules (v1)": "FAIL (+1.8 points)",
+   "PTC/STC field power, 296 fresh modules (v1.1)": "FAIL (+2.85 points; found the bug: sub-gap light did not heat the module)",
+   "PTC/STC field power, 297 fresh modules (v1.2)": "PASS (median +0.45 points, MAE 1.30); per-module skill: none in practice (MAE 1.298 vs constant 1.306, r = 0.15)"
+  },
+  "left_out": [
+   "drift-diffusion and transport barriers (lumped series resistance only)",
+   "photon recycling and luminescent coupling between subcells",
+   "Urbach tails / non-step absorptance (unless an absorptance curve is given)",
+   "Auger/SRH-specific lifetime physics (dark current: radiative + diffusion-type T^3 exp(-Eg/kT) for Si, without the temperature dependence of lifetimes and diffusion lengths)",
+   "degradation, ion migration, hysteresis",
+   "angle of incidence, spectral mismatch of real days (AM1.5G only)"
+  ]
+ },
+ "rounds": [
+  {
+   "refused": [],
+   "audit": {
+    "verdict": "PROBLEM",
+    "problems": [
+     "Baseline S15 (Xu et al., Sci. Adv. 2026, DOI 10.1126/sciadv.aei2945, certified 33.1%) is not the best reported certified perovskite/Si 2T tandem: the configs themselves cite Jia et al., Nature 644:912 (2025), certified 34.58% (BRIEF.md:10), and Chen et al., EES 2026, DOI 10.1039/d6ee02285e, certified 34.28% (BRIEF.md:6); Green et al. efficiency tables v69 35.5% [unverified]. Keep S15 only as the calibration anchor and score candidates as change vs baseline; the absolute 34.58% gain floor is inconsistent with a world calibrated to 33.1%.",
+     "Candidate 1: r_s +0.2 is blamed on TTA diluting HTL201, but TTA is already in the S15 baseline and Jia et al. 2025 reportedly show lower series resistance for HTL201 than Me-4PACz [unverified]; the cost reason is weak and must be re-sourced or set to 3.0.",
+     "Candidate 2: top ERE x2.5 is an unsourced hypothesis; r_s +0.15 for insulating salt residue contradicts the reported mechanism (better band alignment and extraction, FF 86.22% in a same-work CSPV abstract [unverified vs EES PDF]); the config wrongly states that no Voc/Jsc/FF split exists.",
+     "Candidate 3 is identical to the baseline (BRIEF.md:7 vs :4), with zero cost and zero effect; it must be reported as not expressible in this world, not scored as a tested 0 pp result. Bandgap, thickness and current-matching co-optimisation could be expressed with eg_ev/absorbed_fraction. Its citation BRIEF.md:26-28 is stale; the world's omission list is at BRIEF.md:23-25.",
+     "Candidate 4: r_s +0.3 is justified by a conduction-band spike, but Br enrichment mainly lowers the valence band, and Li et al., Angew. Chem. 2025, DOI 10.1002/anie.202512989, report improved extraction (FF 80.45 to 85.44%, Voc 1.312 to 1.368 V) on a 1.79 eV all-perovskite single junction, not a Si tandem; the cost is opposite to the source.",
+     "Candidate 5 mis-cites 'Wang et al.'; the source is Huang et al., ACS Energy Lett. 2026, 11, 3250, DOI 10.1021/acsenergylett.5c04082.",
+     "Candidate 5 models a front-only C60 (400-550 nm) loss as a broadband parasitic_absorption cut 0.04 to 0.026, which also raises bottom-cell current (+0.193 mA/cm2 tandem gain including reflectance, all in the bottom-limited Si cell); a top-only gain gives ~0 tandem gain on this bottom-limited baseline unless the perovskite is thinned to re-match currents.",
+     "Candidate 5 costs lack a physical basis: reflectance +0.005 contradicts Huang's negligible reflection change; r_s +0.8 cites lost lateral transport in C60 although the IZO TCO carries lateral current; r_sh 3500 to 2500 is unsourced and acts as a terminal shunt across the whole tandem.",
+     "Candidate 5 leaves top ERE at 0.0022 although Huang report an average -60 mV Voc loss for 1 nm C60 without PMMA protection; the interface replacement changes recombination and must be costed (or the PMMA-protected variant stated explicitly).",
+     "Assumptions list cites BRIEF.md:6 for the calibration target, but that line is candidate 2; internal line citations are stale."
+    ]
+   }
+  },
+  {
+   "refused": [],
+   "audit": {
+    "verdict": "PROBLEM",
+    "problems": [
+     "Candidate 5 is named an electron-permeable dipolar n-interlayer under plasma-free SnOx, but the config models Huang PMMA/1 nm C60 under ALD: ere 0.001 encodes Huang residual ALD Voc loss, which the named mechanism does not cause",
+     "Candidate 5 cuts broadband parasitic_absorption from 0.04 to 0.029 and leaves absorbed_fraction at 0.93; C60 loss is blue, Huang rematched by thinning perovskite, and the scalar cut also frees NIR light the mechanism does not free",
+     "Candidate 5 r_s 3.1 has a sourced direction (Huang: thinner C60 raises Rs) but no sourced magnitude",
+     "Candidate 3 JSON is identical to the baseline; the mechanism is not expressible and must remain NOT_TESTED rather than a scored 0 pp result",
+     "Candidate 4 ere 0.0066 and sensitivity 0.0194 transfer a 1.79 eV single-junction CsF gain to a 1.67 eV TTA tandem; 0.0194 exceeds Li champion absolute ERE on a 1.50-1.51 V radiative-Voc hand estimate",
+     "Candidate 2 ere 0.0044 is a chosen x2 with no within-study control Voc; Chen 1.974 V / 20.14 mA/cm2 / FF 86.22% is confirmed only in a CSPV abstract, not the EES PDF",
+     "Candidate 1 +16 mV is verified in Jia SI Table 6 without EDAI, but HTL201:TTA co-assembly on the TTA baseline remains an unverified transfer and may double-count buried passivation",
+     "Assumption text is stale: Green v69 Table 4 lists LONGi 35.5% ESTI, so the class bar is 2.4 pp above 33.1%, and BRIEF.md line citations :6/:21/:23/:26-28/:36 do not match the current file"
+    ]
+   }
+  }
+ ],
+ "configs": {
+  "baseline": {
+   "config": {
+    "junctions": [
+     {
+      "eg_ev": 1.67,
+      "ere": 0.0022,
+      "absorbed_fraction": 0.93,
+      "deg_dt_ev_per_k": 0.0
+     },
+     {
+      "material": "Si",
+      "ere": 0.004,
+      "absorbed_fraction": 0.99
+     }
+    ],
+    "reflectance": 0.02,
+    "parasitic_absorption": 0.04,
+    "r_s_ohm_cm2": 3.0,
+    "r_sh_ohm_cm2": 3500,
+    "conditions": {
+     "mode": "STC"
+    }
+   },
+   "describes": "CALIBRATION ANCHOR, not class SOTA (BRIEF.md:6). Xu et al., Sci. Adv. 2026, DOI 10.1126/sciadv.aei2945: inverted ~1.67 eV perovskite, Me-4PACz:TTA buried SAM, 10 nm C60 / ALD SnO2 / IZO on textured SHJ. Table S5: 1.95 V, 20.5 mA/cm2, FF 83.3%, 33.3% lab; certified 33.1% on 0.999 cm2. Hand estimate (no world run, unverified fluxes): Jtop 20.517, Jbot 20.483 mA/cm2, Voc 1.231+0.719=1.950 V. Better certified 2T P/Si cells exist (Jia et al., Nature 644:912, 2025, 34.58%; Chen et al., EES 2026, DOI 10.1039/d6ee02285e, 34.28%; Green et al. tables v69 LONGi 35.5% [unverified by leader]). Candidates are scored as delta vs this world's baseline; retune only r_s if the world misses 33.1+/-0.3%."
+  },
+  "candidates": [
+   {
+    "name": "HTL201:TTA co-assembled hole-selective SAM on the S15 textured SHJ tandem",
+    "config": {
+     "junctions": [
+      {
+       "eg_ev": 1.67,
+       "ere": 0.0041,
+       "absorbed_fraction": 0.93,
+       "deg_dt_ev_per_k": 0.0
+      },
+      {
+       "material": "Si",
+       "ere": 0.004,
+       "absorbed_fraction": 0.99
+      }
+     ],
+     "reflectance": 0.02,
+     "parasitic_absorption": 0.04,
+     "r_s_ohm_cm2": 3.0,
+     "r_sh_ohm_cm2": 3500,
+     "conditions": {
+      "mode": "STC"
+     }
+    },
+    "cost_reasoning": "Jia et al., Nature 644, 912-919 (2025), DOI 10.1038/s41586-025-09333-z: certified 34.58% at 1.004 cm2. Effect uses the within-study SAM delta (SI Table 6, no EDAI): HTL201 1.983 V vs Me-4PACz 1.967 V average = +16 mV, ERE x1.86 at kT/q=25.69 mV, top ere 0.0022->0.0041. The +51 mV gap to S15 is cross-stack and includes Jia's ~1.69 eV gap, so it is only an upper bound. Transfer onto HTL201:TTA co-assembly [unverified]; novelty [unverified]. Cost: r_s stays 3.0 because Jia Fig. 3c reports lower Rs and a smaller pFF-FF gap for HTL201, and TTA is already in the baseline (old +0.2 was opposite the source). Optics unchanged: molecular monolayer. Sensitivity: ere 0.0030."
+   },
+   {
+    "name": "Oxalatoborate (Na[B(C2O4)F2]) bulk additive in the TTA-buried 1.67 eV top cell",
+    "config": {
+     "junctions": [
+      {
+       "eg_ev": 1.67,
+       "ere": 0.0044,
+       "absorbed_fraction": 0.93,
+       "deg_dt_ev_per_k": 0.0
+      },
+      {
+       "material": "Si",
+       "ere": 0.004,
+       "absorbed_fraction": 0.99
+      }
+     ],
+     "reflectance": 0.02,
+     "parasitic_absorption": 0.04,
+     "r_s_ohm_cm2": 3.0,
+     "r_sh_ohm_cm2": 3500,
+     "conditions": {
+      "mode": "STC"
+     }
+    },
+    "cost_reasoning": "Chen et al., Energy Environ. Sci. 2026, 19, 5398-5410, DOI 10.1039/d6ee02285e: certified 34.28% at 1.001 cm2. A Voc/Jsc/FF split exists in the same-work CSPV abstract [unverified vs EES PDF]: 1.974 V, 20.14 mA/cm2, FF 86.22%, CBO 0.43->0.41 eV. Chen's control Voc is not available, so 1.974-1.95=+24 mV is a cross-stack upper bound. Scored effect: top ERE x2.0 (+17.8 mV), ere 0.0044 [hypothesis]; sensitivity ere 0.0022 (no gain) and 0.0056 (+24 mV). Cost: r_s stays 3.0 because the reported mechanism is better alignment and faster extraction (old +0.15 residue penalty contradicted it); the FF rise is not credited. Optics unchanged: dilute additive, and Chen Jsc 20.14 is not above S15 20.5, so no current gain is credited."
+   },
+   {
+    "name": "Mobile-ion density reduction plus photoshunt-aware co-optimisation of bandgap, thickness and current mismatch",
+    "config": {
+     "junctions": [
+      {
+       "eg_ev": 1.67,
+       "ere": 0.0022,
+       "absorbed_fraction": 0.93,
+       "deg_dt_ev_per_k": 0.0
+      },
+      {
+       "material": "Si",
+       "ere": 0.004,
+       "absorbed_fraction": 0.99
+      }
+     ],
+     "reflectance": 0.02,
+     "parasitic_absorption": 0.04,
+     "r_s_ohm_cm2": 3.0,
+     "r_sh_ohm_cm2": 3500,
+     "conditions": {
+      "mode": "STC"
+     }
+    },
+    "cost_reasoning": "NOT EXPRESSIBLE; report as NOT_TESTED, not as a tested 0 pp result. Mobile ions, Debye screening (20.6 nm at 1e17 vs 206 nm at 1e15 cm-3, eps_r=30, computed) and S20's bias-dependent photoshunt need drift-diffusion, which the world omits (BRIEF.md:26-28); r_sh (BRIEF.md:23) is a constant terminal shunt, not Rp,photo(V). Bandgap/thickness matching is expressible via eg_ev/absorbed_fraction, but without a photoshunt model the same sweep is equally available to the baseline and does not test this mechanism. Baseline config given per BRIEF.md:36."
+   },
+   {
+    "name": "Br-rich halide-inverted surface skin (CsF-type) at the perovskite/C60 interface of the S15 stack",
+    "config": {
+     "junctions": [
+      {
+       "eg_ev": 1.67,
+       "ere": 0.0066,
+       "absorbed_fraction": 0.93,
+       "deg_dt_ev_per_k": 0.0
+      },
+      {
+       "material": "Si",
+       "ere": 0.004,
+       "absorbed_fraction": 0.99
+      }
+     ],
+     "reflectance": 0.02,
+     "parasitic_absorption": 0.04,
+     "r_s_ohm_cm2": 3.0,
+     "r_sh_ohm_cm2": 3500,
+     "conditions": {
+      "mode": "STC"
+     }
+    },
+    "cost_reasoning": "Li et al., Angew. Chem. Int. Ed. 2025, DOI 10.1002/anie.202512989: 1.79 eV inverted single junction, not a Si tandem. Control 1.312 V / 17.65 mA/cm2 / FF 80.45% -> CsF 1.368 V / 17.87 / FF 85.44% (FF value disputed, ~84.3-84.7% in another read [unverified vs PDF]). The Br-rich skin lowers the valence band and improves extraction, so the old r_s +0.3 conduction-band-spike cost is opposite the source; r_s stays 3.0 and the FF rise is not credited. Effect: top ERE x3 (+28 mV), about half the +56 mV champion gain; transfer to a 1.67 eV TTA-buried Si tandem [unverified]. absorbed_fraction stays 0.93 because Li's Jsc rose, so a skin absorption cost is unsourced. Sensitivity: ere 0.0044 (x2) and 0.0194 (x8.8, full transfer)."
+   },
+   {
+    "name": "Electron-permeable dipolar n-interlayer replacing most of the C60, under a plasma-free SnOx buffer (repaired #i56)",
+    "config": {
+     "junctions": [
+      {
+       "eg_ev": 1.67,
+       "ere": 0.001,
+       "absorbed_fraction": 0.93,
+       "deg_dt_ev_per_k": 0.0
+      },
+      {
+       "material": "Si",
+       "ere": 0.004,
+       "absorbed_fraction": 0.99
+      }
+     ],
+     "reflectance": 0.02,
+     "parasitic_absorption": 0.029,
+     "r_s_ohm_cm2": 3.1,
+     "r_sh_ohm_cm2": 3500,
+     "conditions": {
+      "mode": "STC"
+     }
+    },
+    "cost_reasoning": "Source: Huang et al., ACS Energy Lett. 2026, 11, 3250-3257, DOI 10.1021/acsenergylett.5c04082 (not Wang). Modelled as Huang's PMMA-protected 1 nm C60 analog; the designed dipolar n-molecule (dEc~0, dEv>0.5 eV) is [hypothesis] and not identified. Optics: Huang thinned the perovskite to rematch and measured tandem Jsc +0.24 (abstract) to +0.3 (average) mA/cm2 vs 10 nm C60, which is also S15's thickness. After rematching, the recovered blue light is shared by both subcells, so a broadband cut sized to raise both by ~+0.24 mA/cm2 matches the measured outcome: dJ/dp ~ 20.48/0.94 = 21.8 mA/cm2, so p 0.04->0.029 (hand estimate; world run must confirm dJsc <= +0.24). Reflectance stays 0.02: Huang reports negligible reflection change. Recombination: unprotected 1 nm C60 is -60 mV (ERE x0.097); PMMA recovers ~40 mV, leaving -20 mV (ERE x0.459), ere 0.0010. Series resistance: Huang reports higher Rs for thinner C60 without a value; r_s 3.0->3.1 [hypothesis magnitude, sourced direction]; IZO carries lateral current, so the old +0.8 is rejected. r_sh stays 3500 (old 2500 unsourced; terminal shunt). Sensitivity: ere 0.0022 / 0.00021; r_s 3.0 / 3.2; p 0.04 (no optical credit)."
+   }
+  ],
+  "assumptions": [
+   "Calibration target is S15 33.1% (BRIEF.md:6). Candidates are scored as delta vs the world's baseline output; a delta counts only if it exceeds the world's calibration error eps. Beating the class record requires delta > 1.48 pp + eps (Jia 34.58%), or > 2.4 pp + eps if Green v69 35.5% is accepted [unverified by leader].",
+   "Hand arithmetic only, no world run: AM1.5G 23.45 mA/cm2 above 1.67 eV and 43.8 mA/cm2 above 1.12 eV, and radiative Voc 1.388 V (top) / 0.861 V (Si), are [unverified vs world spectrum]; kT/q = 25.69 mV at 298.15 K.",
+   "Voc shifts map to ERE via dVoc = (kT/q) ln(ERE ratio) with ideality 1, applied to the top junction only; the world's internal mapping is [unverified].",
+   "Top deg_dt_ev_per_k = 0.0 because the real (positive) perovskite coefficient is outside the allowed -0.002..0 range (BRIEF.md:21); no effect at STC.",
+   "r_s = 3.0 ohm cm2 is a lumped stand-in for non-shunt FF loss. FF gains reported for candidates 1, 2 and 4 are not credited (conservative).",
+   "Candidates are run one at a time, never combined. Candidate 3 is NOT_TESTED (not expressible, BRIEF.md:26-28).",
+   "Candidate 5 is the PMMA-protected Huang analog with rematched optics (p 0.029). Huang's measured rematched tandem Jsc gain justifies the broadband proxy; the unrematched form is rejected.",
+   "Chen's Voc/Jsc/FF come from a CSPV abstract [unverified vs EES PDF]. Jia SI Table 6 (+16 mV) was checked by one team member only.",
+   "Line citations refer to the current try1/BRIEF.md; the critique at BRIEF.md:39 uses stale line numbers."
+  ],
+  "left_out": [
+   "Drift-diffusion, transport barriers, mobile ions, Debye screening, bias-dependent photoshunt, photon recycling, luminescent coupling, Urbach tails, Auger/SRH temperature dependence, degradation and stability (BRIEF.md:26-28).",
+   "Spectral parasitic absorption: the world has one broadband p for both subcells; candidate 5 uses a rematched-equivalent proxy.",
+   "0.999 cm2 S15 aperture vs 1 cm2 designated area; certification cell temperature.",
+   "Chen EES J-V tables (control vs additive); Li full-text FF/QFLS values; Jia SI Table 5 with-EDAI averages; any P/Si demonstration of the CsF skin; an identified dipolar n-type molecule; HTL201+TTA co-assembly data; Green v69 table entry checked by the leader."
+  ]
+ }
+}

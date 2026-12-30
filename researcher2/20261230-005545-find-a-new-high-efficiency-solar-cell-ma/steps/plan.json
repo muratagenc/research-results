@@ -1,0 +1,15 @@
+{
+ "metric": "Power conversion efficiency (PCE) at maximum power under AM1.5G (1000 W/m\u00b2), 298 K, for a 1 cm\u00b2 designated-area monolithic perovskite-silicon tandem cell",
+ "unit": "%",
+ "better": "higher",
+ "queries": [
+  "Solar cell efficiency tables Version 68 Joule 2026",
+  "perovskite silicon tandem solar cell record efficiency 2025 2026",
+  "triple-junction perovskite silicon tandem passivation 2025 2026",
+  "all-perovskite tandem wide bandgap voltage loss 2025 2026",
+  "perovskite tandem optical constants external radiative efficiency",
+  "perovskite silicon tandem interface defect density 2024 2026"
+ ],
+ "simulatable": true,
+ "test_idea": "Using pure-Python complex transfer-matrix optics over an embedded ASTM G173-03 AM1.5G spectrum coupled to a multi-junction non-ideal diode solver (incorporating published layer n/k spectra, external radiative efficiency, Auger recombination, and series resistance), compute J-V curves and 1-sun PCE. Validate the solver against the certified 2025-2026 tandem record before comparing candidate architectures and bandgap/passivation stacks."
+}

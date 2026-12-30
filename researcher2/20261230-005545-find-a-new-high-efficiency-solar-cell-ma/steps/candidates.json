@@ -1,0 +1,97 @@
+{
+ "candidates": [
+  {
+   "name": "HTL201:TTA co-assembled hole-selective SAM on the S15 textured SHJ tandem",
+   "mechanism": "HTL201 is an asymmetric carbazole SAM (Nature 644, 912-919, 2025; not in pack; checked via PubMed 40623441). It improves TCO coverage and gave certified 34.58% at 1 cm2 with Voc 2.001 V. S15 uses noncoplanar TTA with Me-4PACz to stop aggregation and reaches 1.95 V. Replacing Me-4PACz with HTL201 in the TTA co-assembly targets coverage and aggregation together. The aim is to combine HTL201-level Voc with S15's buried-interface stability. To our knowledge this has not been reported [novelty unverified].",
+   "expected_gain": "[hypothesis] +0.5 to +1.4 % abs vs 33.1% (pack baseline), mostly from Voc of +30 to +50 mV. Reaching or beating the verified class record of 34.58% needs the upper end. The lower end applies if the two molecules compete for anchoring sites and raise contact resistance. Transfer from IZO to the S15 NiOx/TCO stack is [unverified].",
+   "test": "In ai-simworld, calibrate an S15 twin (1.95 V, 20.5 mA cm-2, FF 83.3%, 1 cm2, AM1.5G, 298 K) and record the calibration error. Compare four SAMs: Me-4PACz only, TTA:Me 3:1, HTL201 only, and HTL201:TTA 3:1. Model each as a change in hole surface recombination velocity and buried contact resistance, with the 1.67 eV absorber fixed. Count a gain only if it exceeds the calibration error. Report against both 33.1% and 34.58%.",
+   "key_terms": [
+    "HTL201 TTA co-assembly",
+    "asymmetric self-assembled monolayer perovskite silicon tandem",
+    "noncoplanar multidentate SAM co-assembly",
+    "textured TCO SAM coverage Voc"
+   ],
+   "sources": [
+    "S15",
+    "S7",
+    "S20"
+   ]
+  },
+  {
+   "name": "Oxalatoborate (Na[B(C2O4)F2]) bulk additive in the TTA-buried 1.67 eV top cell",
+   "mechanism": "[grok] reports Chen et al. (EES 2026, DOI 10.1039/d6ee02285e; not in pack; [unverified] by the moderator): certified 34.28% at 1.001 cm2, from slower WBG crystallization, more uniform halides, and better perovskite/C60 alignment. TTA in S15 fixes only the buried side. The additive acts on the bulk and the C60 side, which TTA does not reach. Score it separately from KOCN [S4], a different bulk lever.",
+   "expected_gain": "[hypothesis] +0.4 to +1.2 % abs vs 33.1%. The upper end assumes the reported result transfers fully. The gain would reverse if the additive raises Urbach energy or disturbs TTA wetting. On its own it is unlikely to beat 34.58%.",
+   "test": "On the calibrated S15 twin, vary bulk SRH lifetime (x1 to x5) and the perovskite/C60 conduction-band offset (+/-50-100 meV). Score this arm and a KOCN-only arm separately, then run a 2x2 factorial with the HTL201:TTA arm.",
+   "key_terms": [
+    "oxalatoborate perovskite additive",
+    "Na[B(C2O4)F2] wide-bandgap perovskite",
+    "perovskite silicon tandem bulk additive C60 alignment",
+    "crystallization halide homogeneity WBG tandem"
+   ],
+   "sources": [
+    "S15",
+    "S4",
+    "S13",
+    "S6"
+   ]
+  },
+  {
+   "name": "Mobile-ion density reduction plus photoshunt-aware co-optimisation of bandgap, thickness and current mismatch",
+   "mechanism": "S20 traces the photoshunt to extraction competing with recombination, set by the transport layers and the electric field. S12 names ion migration as the main metastability. S1, S4 and S8 report suppressed ion migration or ionic losses. Fewer mobile ions means a longer Debye screening length (20.6 nm at 1e17 vs 206 nm at 1e15 cm-3, for an assumed epsilon_r=30 at 298 K; computed). That keeps a drift field in the bulk at the maximum power point and raises R_p,photo. S20 says a smaller photoshunt lets the cell run closer to current matching, so bandgap, thickness and mismatch are re-optimised afterwards (merges #i47, #i50, #i49 and #i2).",
+   "expected_gain": "[hypothesis] +0.3 to +0.9 % abs vs 33.1% from fill factor plus a small Jsc recovery. The re-optimisation adds +0.2 to +0.5 on top. The S15 ion density is [unverified]. If FF and R_p,photo stay flat as N_ion is swept, the idea is falsified.",
+   "test": "Drift-diffusion with mobile ions on the S15 twin. Sweep N_ion over 1e17, 1e16 and 1e15 cm-3 at two transport-layer mobilities. Then sweep top-minus-bottom Jsc from 0 to -1 mA cm-2, Eg from 1.63 to 1.70 eV, and thickness from 400 to 700 nm. Report PCE, FF and R_p,photo at 1 cm2.",
+   "key_terms": [
+    "photoshunt perovskite silicon tandem",
+    "mobile ion Debye screening perovskite fill factor",
+    "current mismatch bottom-cell-limited tandem",
+    "ion migration wide-bandgap tandem"
+   ],
+   "sources": [
+    "S20",
+    "S12",
+    "S1",
+    "S4",
+    "S8",
+    "S15"
+   ]
+  },
+  {
+   "name": "Br-rich halide-inverted surface skin (CsF-type) at the perovskite/C60 interface of the S15 stack",
+   "mechanism": "S6 shows that uneven halide distribution causes Voc loss. [grok] cites an all-perovskite study (Angew. Chem. 2025, DOI 10.1002/anie.202512989; [unverified]) in which a CsF treatment turns an I-rich WBG surface into a Br-rich skin and raises QFLS at C60. A slightly wider-gap n-side skin also deepens the hole barrier that S14 and S20 identify as necessary for FF. Using it on a perovskite/silicon tandem with a TTA buried interface is not reported in the pack.",
+   "expected_gain": "[hypothesis] +20 to +50 mV tandem Voc, about +0.3 to +0.8 % abs vs 33.1%. The gain would reverse if the gradient segregates under 1 sun [S13] or if the existing top-surface treatment already removes the I-rich skin.",
+   "test": "1D drift-diffusion with Eg rising 40-80 meV over the last 20-40 nm at the C60 side, compared with a flat 1.67 eV twin. Run with ion mobility set to zero and to a finite value. Report QFLS, R_p,photo and PCE at 1 cm2.",
+   "key_terms": [
+    "surface halide inversion wide-bandgap perovskite",
+    "CsF bromide-rich surface perovskite C60",
+    "graded bandgap n-side perovskite silicon tandem",
+    "iodide-rich surface Voc loss"
+   ],
+   "sources": [
+    "S6",
+    "S14",
+    "S20",
+    "S13",
+    "S15"
+   ]
+  },
+  {
+   "name": "Electron-permeable dipolar n-interlayer replacing most of the C60, under a plasma-free SnOx buffer (repaired #i56)",
+   "mechanism": "C60 absorbs blue light parasitically and the perovskite/C60 interface is lossy. A sub-1.5 nm dipolar n-type molecular layer with Delta E_C close to 0 and Delta E_V above 0.5 eV would keep electron extraction and the hole barrier (S14, S20) while cutting C60 absorption. A thermal-ALD SnOx buffer then replaces the damaging sputtered stack [S28]. This is a repaired version of #i56: the 2D wide-gap cap blocked electrons. The 350 nm MgF2 variant is rejected as insulating, and sub-nm MgFx interlayers are already published [unverified, from memory].",
+   "expected_gain": "[hypothesis] +0.4 to +1.0 % abs vs 33.1% from Jsc in the blue and Voc at the top interface. Confidence is low: ALD on the perovskite may cause damage, and no molecule with these band offsets has been identified.",
+   "test": "Transfer-matrix optics plus drift-diffusion on the S15 twin with C60 at 10, 5 and 0 nm. Add an interlayer with Delta E_C in [-0.1, +0.2] eV, Delta E_V in [0.3, 0.8] eV and electron-contact SRV in [10, 1000] cm/s. Report the PCE map and the region where the gain beats the calibration error.",
+   "key_terms": [
+    "C60-free perovskite silicon tandem",
+    "dipolar n-type self-assembled monolayer electron contact",
+    "ALD SnOx perovskite buffer without C60",
+    "electron-selective interlayer hole barrier wide-bandgap"
+   ],
+   "sources": [
+    "S14",
+    "S15",
+    "S20",
+    "S28",
+    "S4"
+   ]
+  }
+ ]
+}

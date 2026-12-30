@@ -1,0 +1,90 @@
+{
+ "goal": "Find a new high-efficiency solar cell material or device structure, based on the latest published research (2023-2026), that could beat today's best reported power conversion efficiency for its class; test the candidates in the ai-simworld simulated solar-cell world.",
+ "started": "2026-12-30T00:55:45",
+ "steps": {
+  "plan": "2026-12-30T01:07:30",
+  "search": "2026-12-30T01:08:17",
+  "sota": "2026-12-30T01:17:37",
+  "ideas": "2026-12-30T01:45:50",
+  "candidates": "2026-12-30T02:01:38",
+  "novelty": "2026-12-30T02:01:48",
+  "world_test": "2026-12-30T03:22:57"
+ },
+ "team": {
+  "cmd": [
+   "python3",
+   "dtv8.py"
+  ],
+  "brainstorm": true
+ },
+ "code_sha": "cc053e6adfdbf1b0",
+ "team_calls": 8,
+ "cache_log_tail": [
+  {
+   "url": "https://api.openalex.org/works?search=Solar+cell+efficiency+tables+Version+68+Joule+2026&filter=from_publication_date%3A2023-01-01%2Cis_retracted%3Afalse&per-page=12&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Cis_retracted",
+   "cached": false
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=all%3ASolar+AND+all%3Acell+AND+all%3Aefficiency+AND+all%3Atables+AND+all%3AVersion&sortBy=submittedDate&sortOrder=descending&max_results=6",
+   "cached": false
+  },
+  {
+   "url": "https://api.openalex.org/works?search=perovskite+silicon+tandem+solar+cell+record+efficiency+2025+2026&filter=from_publication_date%3A2023-01-01%2Cis_retracted%3Afalse&per-page=12&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Cis_retracted",
+   "cached": false
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=all%3Aperovskite+AND+all%3Asilicon+AND+all%3Atandem+AND+all%3Asolar+AND+all%3Acell&sortBy=submittedDate&sortOrder=descending&max_results=6",
+   "cached": false
+  },
+  {
+   "url": "https://api.openalex.org/works?search=triple-junction+perovskite+silicon+tandem+passivation+2025+2026&filter=from_publication_date%3A2023-01-01%2Cis_retracted%3Afalse&per-page=12&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Cis_retracted",
+   "cached": false
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=all%3Atriple-junction+AND+all%3Aperovskite+AND+all%3Asilicon+AND+all%3Atandem+AND+all%3Apassivation&sortBy=submittedDate&sortOrder=descending&max_results=6",
+   "cached": false
+  },
+  {
+   "url": "https://api.openalex.org/works?search=all-perovskite+tandem+wide+bandgap+voltage+loss+2025+2026&filter=from_publication_date%3A2023-01-01%2Cis_retracted%3Afalse&per-page=12&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Cis_retracted",
+   "cached": false
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=all%3Aall-perovskite+AND+all%3Atandem+AND+all%3Awide+AND+all%3Abandgap+AND+all%3Avoltage&sortBy=submittedDate&sortOrder=descending&max_results=6",
+   "cached": false
+  },
+  {
+   "url": "https://api.openalex.org/works?search=perovskite+tandem+optical+constants+external+radiative+efficiency&filter=from_publication_date%3A2023-01-01%2Cis_retracted%3Afalse&per-page=12&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Cis_retracted",
+   "cached": false
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=all%3Aperovskite+AND+all%3Atandem+AND+all%3Aoptical+AND+all%3Aconstants+AND+all%3Aexternal&sortBy=submittedDate&sortOrder=descending&max_results=6",
+   "cached": false
+  },
+  {
+   "url": "https://api.openalex.org/works?search=perovskite+silicon+tandem+interface+defect+density+2024+2026&filter=from_publication_date%3A2023-01-01%2Cis_retracted%3Afalse&per-page=12&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Cis_retracted",
+   "cached": false
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=all%3Aperovskite+AND+all%3Asilicon+AND+all%3Atandem+AND+all%3Ainterface+AND+all%3Adefect&sortBy=submittedDate&sortOrder=descending&max_results=6",
+   "cached": false
+  },
+  {
+   "url": "https://api.openalex.org/works?search=HTL201+TTA+co-assembly+asymmetric+self-assembled+monolayer+perovskite+silicon+tandem&filter=from_publication_date%3A2016-01-01%2Cis_retracted%3Afalse&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Cis_retracted",
+   "cached": false
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=all%3AHTL201+AND+all%3ATTA+AND+all%3Aco-assembly+AND+all%3Aasymmetric+AND+all%3Aself-assembled&sortBy=submittedDate&sortOrder=descending&max_results=5",
+   "cached": false
+  },
+  {
+   "url": "https://api.openalex.org/works?search=noncoplanar+multidentate+SAM+co-assembly+textured+TCO+SAM+coverage+Voc&filter=from_publication_date%3A2016-01-01%2Cis_retracted%3Afalse&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index%2Ccited_by_count%2Cprimary_location%2Cauthorships%2Cis_retracted",
+   "cached": false
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=all%3Anoncoplanar+AND+all%3Amultidentate+AND+all%3ASAM+AND+all%3Aco-assembly+AND+all%3Atextured&sortBy=submittedDate&sortOrder=descending&max_results=5",
+   "cached": false
+  }
+ ],
+ "finished": "2026-12-30T03:22:57",
+ "outcome": "AUDIT_FAILED"
+}
